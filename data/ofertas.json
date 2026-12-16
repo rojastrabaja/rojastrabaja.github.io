@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T05:50:43.021521+00:00",
+ "actualizado": "2026-12-16T03:59:21.602649+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -9,11 +9,179 @@
  },
  "resumen": {
   "encontradas": 75,
-  "vencidas_quitadas": 20,
+  "vencidas_quitadas": 18,
   "duplicadas_quitadas": 0,
-  "publicadas": 55
+  "publicadas": 57
  },
  "ofertas": [
+  {
+   "titulo": "IT Systems Analyst - SAP B1 Support",
+   "empresa": "Neogen Corporation",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-16T00:03:07+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/neogen-corporation/jobs/it-systems-analyst-sap-b1-support?utm_source=api",
+   "descripcion": "Come Be Part Of A Mission that Matters!  From inside the farm gate to our dinner plates, Neogen protects the world’s food supply.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Remote Project Coordinator (Dispatch & Client Coordination)",
+   "empresa": "Vert Environmental",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T23:09:10+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/vert-environmental/jobs/remote-project-coordinator-dispatch-client-coordination?utm_source=api",
+   "descripcion": "• Department: Project Coordination • Role: Full-Time • Type of Work: Remote • Location: Colombia, Mexico, Argentina, South Africa, Philippines • Employment Type: Independent Contractor (IC) Summary We are seeking a proactive, customer-focused, and highly organized Remote Project Coordinator to join ",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Principal Cybersecurity Engineer",
+   "empresa": "Avenga",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T23:06:47+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/avenga/jobs/principal-cybersecurity-engineer?utm_source=api",
+   "descripcion": "Avenga is an international engineering firm helping businesses operate with AI at the core.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "#1047 - INFOR Developer",
+   "empresa": "Venon Solutions",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T22:45:25+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/venon-solutions/jobs/1047-infor-developer?utm_source=api",
+   "descripcion": "Job Opportunity only available for professionals located in Latin America.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Account Executive",
+   "empresa": "Ryz Labs",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T22:37:50+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/ryz-labs/jobs/account-executive?utm_source=api",
+   "descripcion": "About the Role Our client is a fast-growing, venture-backed US fintech company that offers an all-in-one financial platform (accounting, taxes and back-office support) for freelancers, creators and solo business owners.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "US Tax Assistant",
+   "empresa": "Jambrina CPA",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T22:31:33+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/jambrina-cpa/jobs/us-tax-assistant?utm_source=api",
+   "descripcion": "US Tax Assistant Summary The ideal candidate will be responsible for providing administrative and technical support to the Tax Department in the preparation of U.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Graphic Designer LATAM",
+   "empresa": "CEO Lawyer Personal Injury Law Firm",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T22:26:07+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-latam?utm_source=api",
+   "descripcion": "Graphic Designer & Video Editor (Remote) - LATAM Job Details Job Type: Full-time Expected hours: 40 per week Work Location: Remote Job type: Independent Contractor This job is remote, and you will be responsible for your local taxes About Us The CEO Lawyer Personal Injury Law Firm is dedicated to ed",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sr Central Monitoring Specialist",
+   "empresa": "Fortrea",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T22:18:13+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/fortrea/jobs/sr-central-monitoring-specialist?utm_source=api",
+   "descripcion": "Job Overview: The Senior Central Monitoring Specialist is responsible for the execution of key Central monitoring (Site, subject and study level review as applicable) activities, and in assisting the execution of several key activities and lead certain activities within the study.",
+   "rubro": "Salud",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Junior Data Engineer",
+   "empresa": "Esko",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T20:29:47+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/esko/jobs/junior-data-engineer?utm_source=api",
+   "descripcion": "you will help maintain and support the foundation of our data infrastructure.",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "V105C - Bilingual Family Law Litigation Assistant",
+   "empresa": "Job Duck",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T20:12:22+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/job-duck/jobs/v105c-bilingual-family-law-litigation-assistant?utm_source=api",
+   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Site Contract Associate",
+   "empresa": "Parexel",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T19:50:11+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/parexel/jobs/site-contract-associate?utm_source=api",
+   "descripcion": "When our values align, there's no limit to what we can achieve.",
+   "rubro": "Salud",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Slot Game Designer – Slot Math & Mechanics",
+   "empresa": "High 5 Games",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T13:14:56+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/high-5-games/jobs/senior-slot-game-designer-slot-math-mechanics?utm_source=api",
+   "descripcion": "High 5 Games has made hundreds of slot games, including Da Vinci Diamonds and Golden Goddess, and every one of them started with the math.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Technical Product Manager – High 5 Casino & iGaming (B2C & B2B)",
+   "empresa": "High 5 Games",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T13:11:51+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/high-5-games/jobs/technical-product-manager-high-5-casino-igaming-b2c-b2b?utm_source=api",
+   "descripcion": "High 5 Casino is our own casino app: hundreds of slots made by our own studio, including Da Vinci Diamonds and Golden Goddess, played on web, iOS and Android as a free-to-play social casino and a sweepstakes casino.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "QA Engineer – Slot Game Content & Delivery",
+   "empresa": "High 5 Games",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-15T02:58:01+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/high-5-games/jobs/qa-engineer-slot-game-content-delivery?utm_source=api",
+   "descripcion": "Every new slot game we make has to be right before it reaches players: the features, the wins on screen, the math behind them and the wallet underneath, in our own app High 5 Casino and at the casino operators and aggregators that carry our games.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
   {
    "titulo": "Amazon Account Health and Case Management Specialist (Remote, Argentina)",
    "empresa": "JWC Distribution Inc.",
@@ -36,42 +204,6 @@
    "url": "https://himalayas.app/companies/jwc-distribution-inc/jobs/amazon-listing-and-flat-file-specialist-remote-argentina?utm_source=api",
    "descripcion": "Argentina-based catalog specialists: we need someone in Buenos Aires, CÃ³rdoba, Rosario or elsewhere in the country to own our Amazon flat files and bulk uploads.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Scientific Solution Architect",
-   "empresa": "Code Ocean",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-14T22:34:34+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/code-ocean/jobs/scientific-solution-architect?utm_source=api",
-   "descripcion": "Description The Customer Success Team at Code Ocean brings together diverse team members who possess a unique balance of technical and scientific expertise and strong interpersonal skills.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Your own truck dispatch desk: monthly allowance from day one + profit share",
-   "empresa": "Arkscale Ventures",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-14T22:04:56+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "descripcion": "Do you already dispatch trucks for US owner operators, with carriers you won yourself?",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Launch your own medical credentialing desk: monthly allowance + profit share",
-   "empresa": "Arkscale Ventures",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-14T22:04:56+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-credentialing-desk-monthly-allowance-profit-share?utm_source=api",
-   "descripcion": "You already credential US providers, and you know practices will pay monthly to stay in network.",
-   "rubro": "Salud",
    "primer_empleo": false
   },
   {
@@ -135,18 +267,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Coach- Worldwide",
-   "empresa": "LifeHikes",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-14T13:05:39+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/lifehikes/jobs/coach-worldwide?utm_source=api",
-   "descripcion": "Coach-Worldwide Seeking Coaches to support the Americas, EMEA, and APAC regions.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Account Manager",
    "empresa": "Job Duck",
    "localidad": "Remoto",
@@ -167,18 +287,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/improvado/jobs/ai-full-stack-engineer-platform-team-7750131200?utm_source=api",
    "descripcion": "Job Overview The Full-Stack Developer will join a small, AI-focused team at Improvado, working on core product features and AI agents within a complex, data-intensive marketing analytics SaaS platform.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "VP of Engineering",
-   "empresa": "Improvado",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-14T04:01:07+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/improvado/jobs/vp-of-engineering-5800635825?utm_source=api",
-   "descripcion": "We're a fast-growing Series A startup ($34M raised, $10.",
    "rubro": "Tecnología",
    "primer_empleo": false
   },
@@ -231,42 +339,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Launch your own AI product: monthly allowance from day one + profit share",
-   "empresa": "Arkscale Ventures",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-13T21:58:23+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "descripcion": "You've already built an AI product that people use, at a startup, at a company or on the side, and now you want to build and own your own.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "#1044 - Marketing Coordinator",
-   "empresa": "Venon Solutions",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-13T21:24:15+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/venon-solutions/jobs/1044-marketing-coordinator?utm_source=api",
-   "descripcion": "Job Opportunity only available for professionals located in Latin America.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior AI-assisted DevOps Engineer",
-   "empresa": "Improvado",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-13T20:06:43+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/improvado/jobs/senior-ai-assisted-devops-engineer?utm_source=api",
-   "descripcion": "Improvado is an AI-powered marketing intelligence platform trusted by enterprise brands like ASUS, Activision, Docker, and H&R Block.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "UI/UX Designer – Junior to Senior (LATAM)",
    "empresa": "NetForemost, Inc",
    "localidad": "Remoto",
@@ -311,18 +383,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/sgs/jobs/strategic-business-development-executive-nam-sgs-foodnexus-6027365255?utm_source=api",
    "descripcion": "Role purpose: Create qualified strategic opportunities in North America through systematic outbound prospecting and SGS introductions.",
-   "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Your own outsourced finance desk: monthly allowance from day one + profit share",
-   "empresa": "Arkscale Ventures",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-13T09:32:14+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-   "descripcion": "You have personally won your own bookkeeping, accounting or finance back office clients and delivered the work.",
    "rubro": "Administración",
    "primer_empleo": false
   },
@@ -395,18 +455,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/atomic-hr/jobs/customer-support-agent-remote-latam?utm_source=api",
    "descripcion": "Company Overview Our client is a Series A wealthtech company that builds risk and compliance intelligence for US independent wealth management.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Community Manager  -  REMOTE LATINAMERICA",
-   "empresa": "ELITEBRAIN",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-13T00:25:16+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/elitebrain/jobs/community-manager-remote-latinamerica?utm_source=api",
-   "descripcion": "We are seeking a dynamic, proactive, and customer-focused Community Manager to create a positive, collaborative, and engaging online environment.",
    "rubro": "Atención al cliente",
    "primer_empleo": false
   },
@@ -519,18 +567,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "UI/UX Designer, wealth dashboard",
-   "empresa": "Soupah",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-12T12:26:51+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/soupah/jobs/ui-ux-designer-wealth-dashboard?utm_source=api",
-   "descripcion": "We're looking for a UI designer who can make a screen full of numbers beautiful.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
    "titulo": "TikTok Affiliate and Customer Support Specialist",
    "empresa": "Beauty By Earth",
    "localidad": "Remoto",
@@ -624,18 +660,6 @@
    "url": "https://himalayas.app/companies/wolfram/jobs/software-quality-assurance-engineer-independent-contractor?utm_source=api",
    "descripcion": "Wolfram, creator of Mathematica, Wolfram|Alpha and Wolfram Language, is seeking a full-time Software Quality Assurance Engineer to join its WRI Quality Assurance department.",
    "rubro": "Agro",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Retention Lead Manager",
-   "empresa": "TripleTen",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-11T18:39:50+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/tripleten/jobs/retention-lead-manager-3637716412?utm_source=api",
-   "descripcion": "Description 🤓At TripleTen, we are dedicated to helping people from diverse backgrounds build sustainable careers in tech through digital re-skilling programs.",
-   "rubro": "Comercio y ventas",
    "primer_empleo": false
   },
   {
