@@ -1,19 +1,31 @@
 {
- "actualizado": "2026-12-17T15:28:47.598269+00:00",
+ "actualizado": "2026-12-17T20:07:25.461417+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
   "Jooble": 0,
   "Himalayas": 60,
-  "Get on Board": 14
+  "Get on Board": 15
  },
  "resumen": {
-  "encontradas": 74,
+  "encontradas": 75,
   "vencidas_quitadas": 17,
   "duplicadas_quitadas": 0,
-  "publicadas": 57
+  "publicadas": 58
  },
  "ofertas": [
+  {
+   "titulo": "Site Reliability Engineer Jr",
+   "empresa": "Empresa en Get on Board",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T18:40:52+00:00",
+   "fuente": "Get on Board",
+   "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote",
+   "rubro": "Tecnología",
+   "descripcion": "Título en Ingeniería en Informática, Sistemas, Computación o carrera afín.- Al menos 1 año de experiencia en operación de plataformas cloud, observabilidad, soporte de producción o SRE.-   Conocimientos en Google Cloud Platform (GKE, balanceo de carga, IAM) y/o Microsoft Azure (AKS, Azure Monitor).",
+   "primer_empleo": false
+  },
   {
    "titulo": "Internal Audit Team Lead - Loan Operations, Post-Closing, and Compliance -Turkey",
    "empresa": "World Business Lenders",
