@@ -1,19 +1,283 @@
 {
- "actualizado": "2026-12-17T01:57:56.361136+00:00",
+ "actualizado": "2026-12-17T15:28:47.598269+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
   "Jooble": 0,
   "Himalayas": 60,
-  "Get on Board": 15
+  "Get on Board": 14
  },
  "resumen": {
-  "encontradas": 75,
-  "vencidas_quitadas": 18,
+  "encontradas": 74,
+  "vencidas_quitadas": 17,
   "duplicadas_quitadas": 0,
   "publicadas": 57
  },
  "ofertas": [
+  {
+   "titulo": "Internal Audit Team Lead - Loan Operations, Post-Closing, and Compliance -Turkey",
+   "empresa": "World Business Lenders",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T13:49:55+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/world-business-lenders/jobs/internal-audit-team-lead-loan-operations-post-closing-and-compliance-turkey?utm_source=api",
+   "descripcion": "About World Business Lenders (www. wbl. com) At World Business Lenders (WBL), we are dedicated to providing general-purpose, short-term commercial loans backed by real estate collateral for a diverse range of small and medium-sized businesses across the United States that may not have access to trad",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Payment Collections Specialist",
+   "empresa": "Lodgify",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T10:20:34+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/lodgify/jobs/payment-collections-specialist?utm_source=api",
+   "descripcion": "⭐ Who we are Lodgify is a fast-growing scale-up company leading the vacation rental industry.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Business Development & Partnerships Associate",
+   "empresa": "Toumana Consulting",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T09:59:47+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/toumana-consulting/jobs/business-development-partnerships-associate?utm_source=api",
+   "descripcion": "Toumana Consulting is a boutique marketing consultancy specializing in performance marketing, measurement and analytics, and marketing science.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Technical Leader (.NET)",
+   "empresa": "Somnio Software",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T09:30:00+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/somnio-software/jobs/technical-leader-net?utm_source=api",
+   "descripcion": "We are looking for a Tech Lead with strong . NET experience to lead the technical side of a short, well-scoped project.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Account Executive (SaaS, B2B)",
+   "empresa": "Keepgo",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T09:29:20+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/keepgo/jobs/account-executive-saas-b2b?utm_source=api",
+   "descripcion": "This role is ONLY for experienced B2B SaaS Account Executives.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Matchmaker (Remote)",
+   "empresa": "Settled Love",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T09:29:19+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/settled-love/jobs/matchmaker-remote?utm_source=api",
+   "descripcion": "Apply in 5 minutes: Are you the friend who sets up other friends on dates that tend to work out?",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Product Manager (Fluent English + Russian)",
+   "empresa": "Keepgo",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T09:03:20+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/keepgo/jobs/product-manager-fluent-english-russian?utm_source=api",
+   "descripcion": "Keepgo is a global mobile internet provider offering innovative products and solutions based on virtual technologies, primarily eSIM.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Middle Product Manager (UKRAINE only)",
+   "empresa": "Keepgo",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T09:02:06+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/keepgo/jobs/middle-product-manager-fluent-russian-english?utm_source=api",
+   "descripcion": "Format: Remote, full-time (170h/month) Language: English (Fluent) Keepgo is a global mobile internet provider offering innovative products and solutions based on virtual technologies, primarily eSIM.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "#18 MLOps Platform Engineer Lead (Databricks)",
+   "empresa": "Mutt Data",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T08:53:52+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mutt-data/jobs/18-mlops-platform-engineer-lead-databricks?utm_source=api",
+   "descripcion": "🚀 Join Our Remote Data Products & Machine Learning Startup!",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Link Builder (Ukrainian + English)",
+   "empresa": "Keepgo",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T08:32:54+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/keepgo/jobs/link-builder-b2b-b2c?utm_source=api",
+   "descripcion": "Keepgo is a global mobile internet provider offering innovative products and solutions based on virtual technologies, primarily eSIM.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "B2B Sales Closer (SaaS)",
+   "empresa": "Keepgo",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T08:31:08+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/keepgo/jobs/b2b-sales-closer-saas?utm_source=api",
+   "descripcion": "This role is only for experienced B2B SaaS closers.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Technical Project Manager",
+   "empresa": "Newsweek",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T07:42:42+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/newsweek/jobs/technical-project-manager?utm_source=api",
+   "descripcion": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Creative Director, Fashion",
+   "empresa": "Power Digital Marketing",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T06:36:36+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/power-digital-marketing/jobs/creative-director-fashion?utm_source=api",
+   "descripcion": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "[8SN] Software Engineer HRSD L3 Support",
+   "empresa": "Software Mind",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T06:28:21+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/software-mind/jobs/8sn-software-engineer-hrsd-l3-support?utm_source=api",
+   "descripcion": "We are currently looking for a Software Engineer to join our team and provide L3 engineering support for an enterprise HR Service Delivery platform.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "1218 - Data Analyst",
+   "empresa": "GoFasti",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T04:59:04+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/gofasti/jobs/1218-data-analyst?utm_source=api",
+   "descripcion": "We Make Remote Work Remarkable • TopTalent from LatAm Hello!",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Manager, Regional Marketing, Americas",
+   "empresa": "Danaher",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T03:30:34+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/danaher/jobs/manager-regional-marketing-americas?utm_source=api",
+   "descripcion": "Bring more to life.  Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology?",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Project Manager",
+   "empresa": "Netrix Global",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T03:29:15+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/netrix-global/jobs/senior-project-manager?utm_source=api",
+   "descripcion": "About The Opportunity Netrix Global is looking for a Senior Project Manager for the Professional Services department.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Head of Marketing | $3.5K-$4.5K Base + Uncapped Growth Upside ($100k+/yr Potenti",
+   "empresa": "UPROSPECT",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T03:26:18+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/uprospect/jobs/head-of-marketing-3-5k-4-5k-base-uncapped-growth-upside-100k-yr-potenti?utm_source=api",
+   "descripcion": "Our client is hiring a Head of Marketing to run the company's marketing strategy end to end.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Customer Success Manager",
+   "empresa": "Turno",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T03:10:33+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/turno/jobs/customer-success-manager?utm_source=api",
+   "descripcion": "Customer Success Manager About the Role Turno connects vacation rental hosts with professional cleaners, and we're growing fast.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "#1053 - Revvity Signals ELN Specialist",
+   "empresa": "Venon Solutions",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T02:44:47+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/venon-solutions/jobs/1053-revvity-signals-eln-specialist?utm_source=api",
+   "descripcion": "Job brief - Opportunity only available for Latam Professionals.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "#1049 - LN Functional Consultant",
+   "empresa": "Venon Solutions",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T02:40:56+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/venon-solutions/jobs/1049-ln-functional-consultant?utm_source=api",
+   "descripcion": "Job Opportunity only available for professionals located in Latin America.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "US Benefits & Leave Specialist - Consultant (LATAM)",
+   "empresa": "A La C.A.R.T.E. Solutions",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T02:00:46+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/a-la-c-a-r-t-e-solutions/jobs/us-benefits-leave-specialist-consultant-latam?utm_source=api",
+   "descripcion": "About ALC ALC is a fully remote U. S.  firm that gives growing organizations expert accounting, CFO advisory, payroll and HR support.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
   {
    "titulo": "#1051 - Logistics Business Analyst (Infor LN)",
    "empresa": "Venon Solutions",
@@ -243,18 +507,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Finance Specialist",
-   "empresa": "USA The Nature Conservancy",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T20:26:53+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/usa-the-nature-conservancy/jobs/finance-specialist?utm_source=api",
-   "descripcion": "Location: Chile, Peru, Argentina, Brasil, Belice, Guatemala, Mexico, Colombia, Ecuador Finance Specialist Who We Are: The Nature Conservancy’s mission is to protect the lands and waters upon which all life depends.",
-   "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Python Finance Developer (100% Remote)",
    "empresa": "UBQ Group",
    "localidad": "Remoto",
@@ -303,18 +555,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Senior Python – GenAI",
-   "empresa": "Avenga",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T19:01:02+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/avenga/jobs/senior-python-genai?utm_source=api",
-   "descripcion": "Avenga is an international engineering firm helping businesses operate with AI at the core.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "#1046 - Demand Generation Manager",
    "empresa": "Venon Solutions",
    "localidad": "Remoto",
@@ -339,30 +579,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "AR Specialist",
-   "empresa": "Evercam",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T14:16:50+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/evercam/jobs/ar-specialist?utm_source=api",
-   "descripcion": "This is a remote position.  The Role As our AR Specialist, you'll own the collection of customer receivables across Ireland and the US, using AI-assisted workflows and modern automation tools to keep invoices paid on time, overdue balances actively chased and cash coming in predictably.",
-   "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Performance Marketing Manager",
-   "empresa": "Crimson Education",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T14:14:34+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/crimson-education/jobs/performance-marketing-manager?utm_source=api",
-   "descripcion": "Crimson Education is the world’s leading college admissions consulting firm, with over 1,490 Ivy League offers and 2,410 to the US Top 15.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
    "titulo": "HR Specialist",
    "empresa": "Learntastic",
    "localidad": "Remoto",
@@ -371,90 +587,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/learntastic/jobs/hr-specialist-883264289?utm_source=api",
    "descripcion": "LearnTastic is seeking an organized, proactive, and detail-oriented Human Resources Specialist to manage day-to-day HR operations, recruitment, employee relations, compliance, payroll administration, and employee engagement.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Central Monitoring Specialist",
-   "empresa": "Fortrea",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T12:12:10+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/fortrea/jobs/central-monitoring-specialist?utm_source=api",
-   "descripcion": "Job Overview: The Central Monitoring Specialist is responsible for the execution of key Central monitoring (Site, subject and study level review as applicable) activities and in assisting the execution of several key activities.",
-   "rubro": "Salud",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Customer Support Specialist",
-   "empresa": "Veta Virtual",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T11:30:48+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/veta-virtual/jobs/customer-support-specialist?utm_source=api",
-   "descripcion": "Launch Your Next Successful Chapter with Veta Virtual!",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Operations Specialist",
-   "empresa": "HireBoost",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T11:29:09+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hireboost/jobs/operations-specialist?utm_source=api",
-   "descripcion": "This is a remote position.  About the company They’re the leading digital marketing provider for insurance agencies in the United States.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Business Development Manager Brazil / LatAm (m/f/d)",
-   "empresa": "Expatrio Global Services GmbH",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T11:04:04+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/expatrio-global-services-gmbh/jobs/business-development-manager-brazil-latam-m-f-d?utm_source=api",
-   "descripcion": "JOIN EXPATRIO Expatrio is an ambitious Berlin-based start-up in the field of Fintech and Edtech.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "DevSecOps Engineer",
-   "empresa": "Alpaca",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T07:46:15+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/alpaca/jobs/devsecops-engineer?utm_source=api",
-   "descripcion": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Supply & Logistics Project Manager",
-   "empresa": "Parexel",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T07:45:12+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/parexel/jobs/supply-logistics-project-manager?utm_source=api",
-   "descripcion": "When our values align, there's no limit to what we can achieve.",
-   "rubro": "Salud",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Video Editor",
-   "empresa": "bored panda",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T07:26:47+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/jobs-boredpanda/jobs/video-editor?utm_source=api",
-   "descripcion": "We’re Bored Panda Group – one of the world’s leading tech-driven media and entertainment companies, creating uplifting content in 17 languages for people of all ages.",
    "rubro": "Tecnología",
    "primer_empleo": false
   },
@@ -483,18 +615,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "#6 Data Developer SSr (IoT & Embedded Systems)",
-   "empresa": "Mutt Data",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T05:03:07+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mutt-data/jobs/6-data-developer-ssr-iot-embedded-systems?utm_source=api",
-   "descripcion": "🚀 Join Our Remote Data Products & Machine Learning Startup!",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "#1048 - Product Marketing Manager",
    "empresa": "Venon Solutions",
    "localidad": "Remoto",
@@ -503,18 +623,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/venon-solutions/jobs/1048-product-marketing-manager?utm_source=api",
    "descripcion": "Job brief - Opportunity only available for Latam Professionals.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Demand Generation Marketer",
-   "empresa": "From Day One, Inc.",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T03:22:09+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/fromdayone/jobs/demand-generation-marketer?utm_source=api",
-   "descripcion": "The Demand Generation Marketer is responsible for one number above all others: new leads for our sales team.",
    "rubro": "Diseño y marketing",
    "primer_empleo": false
   },
@@ -555,42 +663,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "IT Systems Analyst - SAP B1 Support",
-   "empresa": "Neogen Corporation",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T00:03:07+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/neogen-corporation/jobs/it-systems-analyst-sap-b1-support?utm_source=api",
-   "descripcion": "Come Be Part Of A Mission that Matters!  From inside the farm gate to our dinner plates, Neogen protects the world’s food supply.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Remote Project Coordinator (Dispatch & Client Coordination)",
-   "empresa": "Vert Environmental",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T23:09:10+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/vert-environmental/jobs/remote-project-coordinator-dispatch-client-coordination?utm_source=api",
-   "descripcion": "• Department: Project Coordination • Role: Full-Time • Type of Work: Remote • Location: Colombia, Mexico, Argentina, South Africa, Philippines • Employment Type: Independent Contractor (IC) Summary We are seeking a proactive, customer-focused, and highly organized Remote Project Coordinator to join ",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Principal Cybersecurity Engineer",
-   "empresa": "Avenga",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T23:06:47+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/avenga/jobs/principal-cybersecurity-engineer?utm_source=api",
-   "descripcion": "Avenga is an international engineering firm helping businesses operate with AI at the core.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "#1047 - INFOR Developer",
    "empresa": "Venon Solutions",
    "localidad": "Remoto",
@@ -615,66 +687,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "US Tax Assistant",
-   "empresa": "Jambrina CPA",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T22:31:33+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/jambrina-cpa/jobs/us-tax-assistant?utm_source=api",
-   "descripcion": "US Tax Assistant Summary The ideal candidate will be responsible for providing administrative and technical support to the Tax Department in the preparation of U.",
-   "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Graphic Designer LATAM",
-   "empresa": "CEO Lawyer Personal Injury Law Firm",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T22:26:07+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/ceo-lawyer-personal-injury-law-firm/jobs/graphic-designer-latam?utm_source=api",
-   "descripcion": "Graphic Designer & Video Editor (Remote) - LATAM Job Details Job Type: Full-time Expected hours: 40 per week Work Location: Remote Job type: Independent Contractor This job is remote, and you will be responsible for your local taxes About Us The CEO Lawyer Personal Injury Law Firm is dedicated to ed",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Sr Central Monitoring Specialist",
-   "empresa": "Fortrea",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T22:18:13+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/fortrea/jobs/sr-central-monitoring-specialist?utm_source=api",
-   "descripcion": "Job Overview: The Senior Central Monitoring Specialist is responsible for the execution of key Central monitoring (Site, subject and study level review as applicable) activities, and in assisting the execution of several key activities and lead certain activities within the study.",
-   "rubro": "Salud",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "V105C - Bilingual Family Law Litigation Assistant",
-   "empresa": "Job Duck",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T20:12:22+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/job-duck/jobs/v105c-bilingual-family-law-litigation-assistant?utm_source=api",
-   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Site Contract Associate",
-   "empresa": "Parexel",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T19:50:11+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/parexel/jobs/site-contract-associate?utm_source=api",
-   "descripcion": "When our values align, there's no limit to what we can achieve.",
-   "rubro": "Salud",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Short-Form Content Editor (Remote, Worldwide)",
    "empresa": "BOLT FARM TREEHOUSE",
    "localidad": "Remoto",
@@ -684,18 +696,6 @@
    "url": "https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide?utm_source=api",
    "descripcion": "BOLT FARM Treehouse is a luxury treehouse resort on a Tennessee mountaintop.",
    "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Acquisitions Manager, US Commercial Real Estate (Part-Time)",
-   "empresa": "WestWind Partners",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-13T21:58:24+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/westwind-partners/jobs/acquisitions-manager-us-commercial-real-estate-part-time?utm_source=api",
-   "descripcion": "WestWind Partners buys value-add industrial and retail buildings across the US.",
-   "rubro": "Tecnología",
    "primer_empleo": false
   }
  ]
