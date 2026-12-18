@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T15:29:02.841940+00:00",
+ "actualizado": "2026-12-18T20:13:19.111179+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -14,6 +14,42 @@
   "publicadas": 57
  },
  "ofertas": [
+  {
+   "titulo": "Business Development Representative",
+   "empresa": "Floowi",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T17:36:55+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/floowi/jobs/business-development-representative?utm_source=api",
+   "descripcion": "Floowi connects top LATAM professionals with leading U.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sales Representative (Remote – LATAM) ",
+   "empresa": "Badichi Group LLC",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T16:23:25+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/badichi-group-llc/jobs/sales-representative?utm_source=api",
+   "descripcion": "Badichi Group LLC is seeking a motivated, proactive, and results-driven Sales Representative to join our remote team.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Oracle DBA Consultant",
+   "empresa": "NTT DATA",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T15:06:08+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/global/jobs/oracle-dba-consultant?utm_source=api",
+   "descripcion": "Location: 100% remote, seeking candidates located in LATAM Contract Length: 11 months, with potential for extension.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
   {
    "titulo": "GTM Specialist (Outbound + Email + Events) | In-Person AI School",
    "empresa": "Atomic HR",
@@ -60,18 +96,6 @@
    "url": "https://himalayas.app/companies/customer-io/jobs/senior-account-executive-amer?utm_source=api",
    "descripcion": "👋 Hello from the Recruiting Team at Customer. io!",
    "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Head of Content",
-   "empresa": "BOLD Magazine",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T11:41:22+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/bold-magazine/jobs/head-of-content?utm_source=api",
-   "descripcion": "Head of Content BOLD MEDIA Make things worth watching.",
-   "rubro": "Diseño y marketing",
    "primer_empleo": false
   },
   {
@@ -315,18 +339,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Sales Representative",
-   "empresa": "Badichi Group LLC",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T22:23:28+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/badichi-group-llc/jobs/sales-representative?utm_source=api",
-   "descripcion": "Badichi Group LLC is seeking a motivated, proactive, and results-driven Sales Representative to join our remote team.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
    "titulo": "B2B Sales Development Representative (SDR) / Appointment Setter - Cold Calling",
    "empresa": "MIE Sales",
    "localidad": "Remoto",
@@ -348,18 +360,6 @@
    "url": "https://himalayas.app/companies/everhelp/jobs/customer-support-specialist-hospitality-german-english?utm_source=api",
    "descripcion": "As EverHelp continues expanding its portfolio of international customer support projects, we are looking for a Customer Support Representative (Hospitality) to join our team.",
    "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Paid Advertising Specialist",
-   "empresa": "Power Digital Marketing",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T20:18:41+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/power-digital-marketing/jobs/paid-advertising-specialist?utm_source=api",
-   "descripcion": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology.",
-   "rubro": "Diseño y marketing",
    "primer_empleo": false
   },
   {
@@ -531,18 +531,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Creative Director, Fashion",
-   "empresa": "Power Digital Marketing",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T06:36:36+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/power-digital-marketing/jobs/creative-director-fashion?utm_source=api",
-   "descripcion": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "#1053 - Revvity Signals ELN Specialist",
    "empresa": "Venon Solutions",
    "localidad": "Remoto",
@@ -588,6 +576,18 @@
    "url": "https://himalayas.app/companies/venon-solutions/jobs/1051-logistics-business-analyst-infor-ln?utm_source=api",
    "descripcion": "Job Opportunity only available for professionals located in Latin America.",
    "rubro": "Transporte",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Fullstack Developer (.NET / Vue)",
+   "empresa": "Somnio Software",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T01:29:52+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/somnio-software/jobs/senior-fullstack-developer-net-vue?utm_source=api",
+   "descripcion": "We are looking for a Senior Fullstack Developer with strong .",
+   "rubro": "Tecnología",
    "primer_empleo": false
   },
   {
