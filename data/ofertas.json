@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T20:07:25.461417+00:00",
+ "actualizado": "2026-12-18T01:05:11.289845+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -15,6 +15,138 @@
  },
  "ofertas": [
   {
+   "titulo": "#19 Data Engineer Semi Senior - AWS",
+   "empresa": "Mutt Data",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T00:54:51+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mutt-data/jobs/19-data-engineer-semi-senior-aws?utm_source=api",
+   "descripcion": "🚀 Join Our Data Products and Machine Learning Development Remote Startup!",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Securities Finance Analyst",
+   "empresa": "Alpaca",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T00:41:33+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/alpaca/jobs/securities-finance-analyst?utm_source=api",
+   "descripcion": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "#8 Data Engineer Semi Senior - Databricks - Latam",
+   "empresa": "Mutt Data",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T23:47:47+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mutt-data/jobs/8-data-engineer-semi-senior-databricks-latam?utm_source=api",
+   "descripcion": "🚀 Join Our Remote Data Products & Machine Learning Startup!",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Associate Publisher Support Manager (EMEA or LATAM only)",
+   "empresa": "Freestar",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T23:18:05+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/freestar/jobs/associate-publisher-support-manager-emea-or-latam-only-1592214742?utm_source=api",
+   "descripcion": "About Freestar: Freestar engineers cutting-edge monetization solutions for websites.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Supply Account Manager - Argentina",
+   "empresa": "HyperGuest",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T22:59:06+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hyperguest/jobs/supply-account-manager-argentina?utm_source=api",
+   "descripcion": "Description HyperGuest, is a dynamic start-up company that develops groundbreaking, game-changing technology for the international travel industry.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sales Representative",
+   "empresa": "Badichi Group LLC",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T22:23:28+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/badichi-group-llc/jobs/sales-representative?utm_source=api",
+   "descripcion": "Badichi Group LLC is seeking a motivated, proactive, and results-driven Sales Representative to join our remote team.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "B2B Sales Development Representative (SDR) / Appointment Setter - Cold Calling",
+   "empresa": "MIE Sales",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T22:19:46+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mie-sales/jobs/b2b-sales-development-representative-sdr-appointment-setter-cold-calling?utm_source=api",
+   "descripcion": "B2B Sales Development Representative (SDR) – Remote MIE Sales is a US-based B2B sales development and appointment-setting agency helping businesses generate qualified sales opportunities through strategic outbound prospecting.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Customer Support Specialist (Hospitality) German, English",
+   "empresa": "Everhelp",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T22:19:45+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/everhelp/jobs/customer-support-specialist-hospitality-german-english?utm_source=api",
+   "descripcion": "As EverHelp continues expanding its portfolio of international customer support projects, we are looking for a Customer Support Representative (Hospitality) to join our team.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "[8AB] Full Stack Developer (.NET + Vue3)",
+   "empresa": "Software Mind",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T20:49:14+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/software-mind/jobs/8ab-full-stack-developer-net-vue3?utm_source=api",
+   "descripcion": "We're currrently hiring for all Latin America Project – the aim you’ll have You’ll join a development team building web applications that support business operations and digital services.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Paid Advertising Specialist",
+   "empresa": "Power Digital Marketing",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T20:18:41+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/power-digital-marketing/jobs/paid-advertising-specialist?utm_source=api",
+   "descripcion": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Solution Architect — Senior or Principal",
+   "empresa": "CONFISA INTERNATIONAL GROUP",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T19:39:45+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/confisa-international-group/jobs/solution-architect-senior-or-principal?utm_source=api",
+   "descripcion": "Solution Architect — Senior or Principal • Full Time • Location and engagement: Mexico, Argentina, and Uruguay are the priority markets.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
    "titulo": "Site Reliability Engineer Jr",
    "empresa": "Empresa en Get on Board",
    "localidad": "Remoto",
@@ -27,15 +159,75 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Internal Audit Team Lead - Loan Operations, Post-Closing, and Compliance -Turkey",
-   "empresa": "World Business Lenders",
+   "titulo": "Senior DevSecOps Engineer",
+   "empresa": "Grow UP HR",
    "localidad": "Remoto",
    "modalidad": "Remoto",
-   "fecha": "2026-12-17T13:49:55+00:00",
+   "fecha": "2026-12-17T18:05:17+00:00",
    "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/world-business-lenders/jobs/internal-audit-team-lead-loan-operations-post-closing-and-compliance-turkey?utm_source=api",
-   "descripcion": "About World Business Lenders (www. wbl. com) At World Business Lenders (WBL), we are dedicated to providing general-purpose, short-term commercial loans backed by real estate collateral for a diverse range of small and medium-sized businesses across the United States that may not have access to trad",
+   "url": "https://himalayas.app/companies/grow-up-hr/jobs/senior-devsecops-engineer?utm_source=api",
+   "descripcion": "We are looking for a hands-on Senior DevSecOps Engineer to lead the secure deployment, operation, and continuous improvement of the firm's internally developed applications, cloud infrastructure, and software delivery environments.",
    "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sr Software Engineer, Adult Education Platform",
+   "empresa": "hireworks",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T17:38:07+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hireworks/jobs/sr-software-engineer-adult-education-platform?utm_source=api",
+   "descripcion": "About hireworks hireworks is building a community of top talent in key international markets by unlocking unparalleled access to positions at leading U.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Junior B2B Activation Manager",
+   "empresa": "RateHawk",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T17:13:18+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/ratehawk/jobs/junior-b2b-activation-manager-987148139?utm_source=api",
+   "descripcion": "Ratehawk is part of Emerging Travel Group - a pioneering travel-tech company also known for its two other brands, ZenHotels and Roundtrip, spanning over 220 markets worldwide.",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Developer Relations Manager, Trading API",
+   "empresa": "Alpaca",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T17:13:13+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/alpaca/jobs/developer-relations-manager-trading-api?utm_source=api",
+   "descripcion": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Offensive Security Engineer – Web & API (Temporary)",
+   "empresa": "Applaudo",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T16:00:41+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/applaudo/jobs/offensive-security-engineer-web-api-temporary?utm_source=api",
+   "descripcion": "About you You are an experienced Offensive Security Engineer who enjoys identifying and validating security vulnerabilities in production web applications and APIs.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Asesor Senior de Ventas Educativas. Equipo - Team Elite",
+   "empresa": "TripleTen",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-17T14:30:24+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/tripleten/jobs/asesor-senior-de-ventas-educativas-equipo-team-elite?utm_source=api",
+   "descripcion": "Description 📚TripleTen es la Edtech #1 en Estados Unidos.",
+   "rubro": "Comercio y ventas",
    "primer_empleo": false
   },
   {
@@ -207,30 +399,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Manager, Regional Marketing, Americas",
-   "empresa": "Danaher",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T03:30:34+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/danaher/jobs/manager-regional-marketing-americas?utm_source=api",
-   "descripcion": "Bring more to life.  Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology?",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior Project Manager",
-   "empresa": "Netrix Global",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T03:29:15+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/netrix-global/jobs/senior-project-manager?utm_source=api",
-   "descripcion": "About The Opportunity Netrix Global is looking for a Senior Project Manager for the Professional Services department.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Head of Marketing | $3.5K-$4.5K Base + Uncapped Growth Upside ($100k+/yr Potenti",
    "empresa": "UPROSPECT",
    "localidad": "Remoto",
@@ -375,18 +543,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Junior Project Coordinator",
-   "empresa": "Netrix Global",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T23:34:36+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/netrix-global/jobs/junior-project-coordinator?utm_source=api",
-   "descripcion": "About The Opportunity Netrix Global is looking for a Junior Project Coordinator for the Professional Services department.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
    "titulo": "Cybersecurity Project Manager – Client Delivery",
    "empresa": "ioSENTRIX",
    "localidad": "Remoto",
@@ -396,18 +552,6 @@
    "url": "https://himalayas.app/companies/iosentrix/jobs/cybersecurity-project-manager-client-delivery?utm_source=api",
    "descripcion": "Location: Remote – Latin America Job Type: Full-time Working Hours: Monday–Friday, 9:00 AM–5:00 PM US Eastern Time Compensation: Depending on experience About ioSENTRIX ioSENTRIX is a US-based cybersecurity consulting firm providing penetration testing, application security, red teaming, security ad",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Creator Manager- Bogota, Columbia",
-   "empresa": "Grail Talent",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T22:34:14+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/grail-talent/jobs/creator-manager-bogota-columbia?utm_source=api",
-   "descripcion": "Fully Remote – Operate from anywhere 🌍 Flexible Schedule – Choose your own schedule ⏰ 100% Commission-Based – Uncapped commission with no fixed limit on your potential 💸 We're looking to partner with some of the best Talent Managers the LATAM has to offer!",
-   "rubro": "Diseño y marketing",
    "primer_empleo": false
   },
   {
@@ -459,30 +603,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Residential Interior Designer (Chief Architect)",
-   "empresa": "Sebring Design Build",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T20:56:17+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/sebring-design-build/jobs/residential-interior-designer-chief-architect-9162883870?utm_source=api",
-   "descripcion": "Residential Interior Designer (Chief Architect) Sebring Design Build Remote - Latin America | Full-time | CST Working hours | $8-$15/ hour About Sebring Design Build Sebring Design Build is a residential design-build remodeling company serving homeowners throughout Franklin, Brentwood, and Williamso",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Clinical Trials Associate",
-   "empresa": "Worldwide Clinical Trials",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T20:55:42+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/clinical-trials-associate-6068643588?utm_source=api",
-   "descripcion": "Join a global Contract Resource Organization (CRO) where innovation meets purpose.",
-   "rubro": "Salud",
-   "primer_empleo": false
-  },
-  {
    "titulo": "QA Engineer",
    "empresa": "Newsweek",
    "localidad": "Remoto",
@@ -495,30 +615,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "GRC Analyst",
-   "empresa": "Klar Technologies GmbH",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T20:29:54+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/klar-technologies-gmbh/jobs/grc-analyst?utm_source=api",
-   "descripcion": "About Klar We're turning one of the world's largest underbanked markets into something fairer, simpler, and more transparent.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "B2B Paid Media Buyer | Remote | LATAM Only | 90012",
-   "empresa": "Remote Talent LATAM",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T20:27:53+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/remote-talent-latam/jobs/b2b-paid-media-buyer-remote-latam-only-90012?utm_source=api",
-   "descripcion": "About Us At Remote Talent LATAM, we connect top Latin American talent with leading companies.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Python Finance Developer (100% Remote)",
    "empresa": "UBQ Group",
    "localidad": "Remoto",
@@ -528,54 +624,6 @@
    "url": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-87082870?utm_source=api",
    "descripcion": "About UBQ. io UBQ. io is a global technology service provider dedicated to building a more sustainable, independent, and equitable future.",
    "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Strategic Account Director, Americas",
-   "empresa": "CAST",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T19:54:17+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/cast/jobs/strategic-account-director-americas?utm_source=api",
-   "descripcion": "Multiple openings: Financial Services · Healthcare · Retail & Consumer Goods · Manufacturing & Industrial · Americas-wide (including Latin America) Position overview Title: Strategic Account Director, Americas — VP (Vice President) level Multiple Openings: We are looking for sellers with experience ",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Product Manager, Detection and Surveillance",
-   "empresa": "Alpaca",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T19:03:23+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/alpaca/jobs/product-manager-detection-and-surveillance?utm_source=api",
-   "descripcion": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Customer Success Manager (Remote, LatAm)",
-   "empresa": "AltiSales",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T19:02:47+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/altisales/jobs/customer-success-manager-remote-latam?utm_source=api",
-   "descripcion": "About the company AltiSales is a leading global professional services company, providing a broad range of services and solutions in strategy, consulting, technology, and operations of Sales and Sales Development.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "#1046 - Demand Generation Manager",
-   "empresa": "Venon Solutions",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T15:11:51+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/venon-solutions/jobs/1046-demand-generation-manager?utm_source=api",
-   "descripcion": "Job brief - Opportunity only available for LATAM professionals.",
-   "rubro": "Diseño y marketing",
    "primer_empleo": false
   },
   {
@@ -615,18 +663,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "#1045 - Growth Marketing Manager",
-   "empresa": "Venon Solutions",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T05:19:19+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/venon-solutions/jobs/1045-growth-marketing-manager?utm_source=api",
-   "descripcion": "Job brief - Opportunity only available for Latam Professionals.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
    "titulo": "#1048 - Product Marketing Manager",
    "empresa": "Venon Solutions",
    "localidad": "Remoto",
@@ -647,18 +683,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/pearster/jobs/senior-f5-waf-security-consultant-bilingual-remote-latam?utm_source=api",
    "descripcion": "Spoiler: This is where your next big move begins.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "[8SO] Senior Business Analyst – Identity & Infrastructure",
-   "empresa": "Software Mind",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T01:29:09+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/software-mind/jobs/8so-senior-business-analyst-identity-infrastructure?utm_source=api",
-   "descripcion": "Project – the aim you’ll have Join a short, high-impact identity modernization assessment for a US-based communications services company with about 13,000 users, 85 domain controllers across on-premises, AWS and Azure, and three Entra ID tenants.",
    "rubro": "Tecnología",
    "primer_empleo": false
   },
@@ -684,30 +708,6 @@
    "url": "https://himalayas.app/companies/venon-solutions/jobs/1047-infor-developer?utm_source=api",
    "descripcion": "Job Opportunity only available for professionals located in Latin America.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Account Executive",
-   "empresa": "Ryz Labs",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-15T22:37:50+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/ryz-labs/jobs/account-executive?utm_source=api",
-   "descripcion": "About the Role Our client is a fast-growing, venture-backed US fintech company that offers an all-in-one financial platform (accounting, taxes and back-office support) for freelancers, creators and solo business owners.",
-   "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Short-Form Content Editor (Remote, Worldwide)",
-   "empresa": "BOLT FARM TREEHOUSE",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-14T22:04:56+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide?utm_source=api",
-   "descripcion": "BOLT FARM Treehouse is a luxury treehouse resort on a Tennessee mountaintop.",
-   "rubro": "Diseño y marketing",
    "primer_empleo": false
   }
  ]
