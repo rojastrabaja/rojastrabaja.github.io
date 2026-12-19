@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T14:48:05.424031+00:00",
+ "actualizado": "2026-12-19T19:25:09.366227+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -14,6 +14,138 @@
   "publicadas": 59
  },
  "ofertas": [
+  {
+   "titulo": "Integrador de Producto (SaaS de RRHH)",
+   "empresa": "TalentCross",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T16:44:45+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/talentcross/jobs/integrador-de-producto-saas-de-rrhh?utm_source=api",
+   "descripcion": "Overview We are looking for a Product Integrator (HR SaaS) to join our Operations team and act as the bridge between clients, Operations, and Development/Technology teams.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "V105 - Bilingual Legal Practice Assistant II",
+   "empresa": "Job Duck",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T15:49:39+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/job-duck/jobs/v105-bilingual-legal-practice-assistant-ii?utm_source=api",
+   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Spanish & English | Remote Customer Support Advisor | Music Streaming",
+   "empresa": "ModSquad",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T15:49:24+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/modsquad/jobs/spanish-english-remote-customer-support-advisor-music-streaming?utm_source=api",
+   "descripcion": "We Could Use Someone Like You in Our Crew.  ModSquad has partnered with one of the world’s leading music streaming platforms and is looking for experienced Customer Support Advisors to join our fully remote team.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Localization Quoting Specialist (LQS)",
+   "empresa": "Welocalize",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T15:48:05+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/welocalize/jobs/localization-quoting-specialist-lqs-2263999577?utm_source=api",
+   "descripcion": "If you have a Candidate Login already, but have forgotten your password please use the steps to reset your password.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "V105 - Legal Administrative Assistant",
+   "empresa": "Job Duck",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T15:47:30+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/job-duck/jobs/v105-legal-administrative-assistant?utm_source=api",
+   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
+   "rubro": "Administración",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Proposal Manager",
+   "empresa": "Ciena",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T15:40:17+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/ciena/jobs/proposal-manager?utm_source=api",
+   "descripcion": "As the global leader in high-speed connectivity, Ciena is committed to a people-first approach.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Customer and Logistics Coordinator",
+   "empresa": "Accuray",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T15:39:39+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/accuray/jobs/customer-and-logistics-coordinator?utm_source=api",
+   "descripcion": "Give hope.  Give health.  Make your mark in the fight against cancer.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Global Marketing Operations Specialist (1-year Fixed-term/Remote)",
+   "empresa": "Generation UK & Ireland",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T14:47:21+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/generation/jobs/global-marketing-operations-specialist-1-year-fixed-term-remote?utm_source=api",
+   "descripcion": "About Generation At Generation, we believe in the power of employment to change lives.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Portuguese (BR) | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
+   "empresa": "Volga Partners",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T13:53:24+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/portuguese-br-labor-payroll-hr-compliance-specialist-sme-ai-evaluator-7601161299?utm_source=api",
+   "descripcion": "About the Opportunity Volga Partners is seeking knowledgeable Human Resources, Labor Law, and Payroll Compliance professionals with specialized expertise in the employment regulations, labor laws, payroll administration, statutory benefits, and HR compliance practices of their country of expertise t",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior AI Software Engineer - .NET & Legacy Modernization",
+   "empresa": "Devsu",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T13:43:35+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/devsu/jobs/senior-ai-software-engineer-net-legacy-modernization?utm_source=api",
+   "descripcion": "We are looking for a Senior AI Engineer to join a technology modernization project for a US-based company in the Retail SaaS industry.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Database Engineer",
+   "empresa": "Symphony Solutions",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T13:41:50+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/symphonysol/jobs/senior-database-engineer?utm_source=api",
+   "descripcion": "We are seeking a contractor with strong database engineering experience to support database modernisation, migration, and cloud-based delivery initiatives for aviation domain.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
   {
    "titulo": "Senior Software Engineer — AI-Native Product Builder",
    "empresa": "Applaudo",
@@ -36,18 +168,6 @@
    "url": "https://himalayas.app/companies/transperfect/jobs/transperfect-spanish-into-latvian-freelance-linguist?utm_source=api",
    "descripcion": "Hello , Hope you are in good health!  TransPerfect is looking for freelance linguists for one of our new clients.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Affiliate Manager",
-   "empresa": "Dotworld",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T03:23:27+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/dotworld/jobs/affiliate-manager?utm_source=api",
-   "descripcion": "Please note that fluency in French is required, as it is our main business language.",
-   "rubro": "Diseño y marketing",
    "primer_empleo": false
   },
   {
@@ -183,18 +303,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Cloud Security Expert (3-months, part-time)",
-   "empresa": "Virtasant",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T20:15:10+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/virtasant/jobs/cloud-security-expert-3-months-part-time?utm_source=api",
-   "descripcion": "About Virtasant Virtasant is a global technology services company with a network of over 4,000 technology professionals across 130+ countries.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Business Development Representative",
    "empresa": "Floowi",
    "localidad": "Remoto",
@@ -240,42 +348,6 @@
    "url": "https://himalayas.app/companies/kinship-ventures/jobs/business-copywriter-and-storyteller?utm_source=api",
    "descripcion": "Part-time · Contractor · Remote · Hourly salary: $15 to $20 USD Worldwide, with partial overlap with Pacific Time required About the role You are the business writer behind Moj Mahdara and her companies.",
    "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Data Engineer — Senior or Principal",
-   "empresa": "CONFISA INTERNATIONAL GROUP",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T12:22:09+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/confisa-international-group/jobs/data-engineer-senior-or-principal?utm_source=api",
-   "descripcion": "Data Engineer — Senior or Principal • Full Time • Location and engagement: Mexico, Argentina, and Uruguay are the priority markets.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior Account Executive - AMER",
-   "empresa": "Customer.io",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T11:46:27+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/customer-io/jobs/senior-account-executive-amer?utm_source=api",
-   "descripcion": "👋 Hello from the Recruiting Team at Customer. io!",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Principal Data Architect",
-   "empresa": "CONFISA INTERNATIONAL GROUP",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T11:39:38+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/confisa-international-group/jobs/principal-data-architect?utm_source=api",
-   "descripcion": "Principal Data Architect • Full Time • Location and engagement: Mexico, Argentina, and Uruguay are the priority markets.",
-   "rubro": "Tecnología",
    "primer_empleo": false
   },
   {
@@ -375,18 +447,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "[8SN] Software Engineer HRSD L3 Support",
-   "empresa": "Software Mind",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T04:18:42+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/software-mind/jobs/8sn-software-engineer-hrsd-l3-support-8939594916?utm_source=api",
-   "descripcion": "We are currently looking for a Software Engineer to join our team and provide L3 engineering support for an enterprise HR Service Delivery platform.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Offensive Security Engineer — Azure (Temporary)",
    "empresa": "Applaudo",
    "localidad": "Remoto",
@@ -411,18 +471,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Portfolio Management Analyst",
-   "empresa": "Ryz Labs",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T01:59:32+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/ryz-labs/jobs/portfolio-management-analyst?utm_source=api",
-   "descripcion": "LATAM - Contractor Fully Remote - Long-Term Portfolio Management Analyst About the role We're looking for a Portfolio Management Analyst to join an Applied AI & Engineering team at a leading global consulting firm.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "#19 Data Engineer Semi Senior - AWS",
    "empresa": "Mutt Data",
    "localidad": "Remoto",
@@ -432,18 +480,6 @@
    "url": "https://himalayas.app/companies/mutt-data/jobs/19-data-engineer-semi-senior-aws?utm_source=api",
    "descripcion": "🚀 Join Our Data Products and Machine Learning Development Remote Startup!",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Securities Finance Analyst",
-   "empresa": "Alpaca",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T00:41:33+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/alpaca/jobs/securities-finance-analyst?utm_source=api",
-   "descripcion": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.",
-   "rubro": "Administración",
    "primer_empleo": false
   },
   {
@@ -507,18 +543,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Solution Architect — Senior or Principal",
-   "empresa": "CONFISA INTERNATIONAL GROUP",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T19:39:45+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/confisa-international-group/jobs/solution-architect-senior-or-principal?utm_source=api",
-   "descripcion": "Solution Architect — Senior or Principal • Full Time • Location and engagement: Mexico, Argentina, and Uruguay are the priority markets.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Site Reliability Engineer Jr",
    "empresa": "Empresa en Get on Board",
    "localidad": "Remoto",
@@ -528,18 +552,6 @@
    "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote",
    "rubro": "Tecnología",
    "descripcion": "Título en Ingeniería en Informática, Sistemas, Computación o carrera afín.- Al menos 1 año de experiencia en operación de plataformas cloud, observabilidad, soporte de producción o SRE.-   Conocimientos en Google Cloud Platform (GKE, balanceo de carga, IAM) y/o Microsoft Azure (AKS, Azure Monitor).",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Sr Software Engineer, Adult Education Platform",
-   "empresa": "hireworks",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T17:38:07+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hireworks/jobs/sr-software-engineer-adult-education-platform?utm_source=api",
-   "descripcion": "About hireworks hireworks is building a community of top talent in key international markets by unlocking unparalleled access to positions at leading U.",
-   "rubro": "Tecnología",
    "primer_empleo": false
   },
   {
@@ -708,18 +720,6 @@
    "url": "https://himalayas.app/companies/spotter-labs/jobs/driver-support-specialist?utm_source=api",
    "descripcion": "We are seeking a dedicated and reliable Driver Support Specialist to join our team.",
    "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Python Finance Developer (100% Remote)",
-   "empresa": "UBQ Group",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T20:11:28+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-87082870?utm_source=api",
-   "descripcion": "About UBQ. io UBQ. io is a global technology service provider dedicated to building a more sustainable, independent, and equitable future.",
-   "rubro": "Administración",
    "primer_empleo": false
   }
  ]
