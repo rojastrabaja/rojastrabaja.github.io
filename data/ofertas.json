@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T00:57:15.558246+00:00",
+ "actualizado": "2026-12-19T14:48:05.424031+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -9,11 +9,191 @@
  },
  "resumen": {
   "encontradas": 74,
-  "vencidas_quitadas": 16,
-  "duplicadas_quitadas": 1,
-  "publicadas": 57
+  "vencidas_quitadas": 15,
+  "duplicadas_quitadas": 0,
+  "publicadas": 59
  },
  "ofertas": [
+  {
+   "titulo": "Senior Software Engineer — AI-Native Product Builder",
+   "empresa": "Applaudo",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T12:50:14+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/applaudo/jobs/senior-software-engineer-ai-native-product-builder?utm_source=api",
+   "descripcion": "About you You are an experienced Senior Software Engineer who enjoys building production-ready applications and leveraging AI coding agents to accelerate software development.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "TransPerfect | Spanish into Latvian Freelance Linguist",
+   "empresa": "TransPerfect",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T03:30:01+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/transperfect/jobs/transperfect-spanish-into-latvian-freelance-linguist?utm_source=api",
+   "descripcion": "Hello , Hope you are in good health!  TransPerfect is looking for freelance linguists for one of our new clients.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Affiliate Manager",
+   "empresa": "Dotworld",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T03:23:27+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/dotworld/jobs/affiliate-manager?utm_source=api",
+   "descripcion": "Please note that fluency in French is required, as it is our main business language.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Business Development Representative",
+   "empresa": "Nearshore Business Solutions",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-19T00:18:16+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/nearshore-business-solutions/jobs/business-development-representative?utm_source=api",
+   "descripcion": "Job Title: Business Development Representative Location: Remote – Latin America Type of Contract: Full-Time | Remote | Independent Contractor Salary Range: $2,000–$2,500 USD/month base + $50–$75 per qualified discovery call held + commission on collected gross profit Language Requirements: English –",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Agency Partnerships & Enablement Manager (Shopify Ecosystem)",
+   "empresa": "agentShop",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:04+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/agentshop/jobs/agency-partnerships-enablement-manager-shopify-ecosystem?utm_source=api",
+   "descripcion": "About agentShop AI shopping agents (ChatGPT, Perplexity, Gemini and native commerce agents) are quickly becoming a new storefront for Shopify brands.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Client Experience Manager - Property Management & Owner Communication",
+   "empresa": "Verandah Properties, LLC",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:03+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/verandah-properties-llc/jobs/client-experience-manager-property-management-owner-communication?utm_source=api",
+   "descripcion": "Build trust with property owners.  Take responsibility for the follow-through.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "NetSuite Functional Consultant",
+   "empresa": "OWOW",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:03+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant?utm_source=api",
+   "descripcion": "About the role We are looking for a NetSuite functional consultant to configure and improve the finance setup for our partners' clients.",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Customer Success Manager (Legal Teams)",
+   "empresa": "Wansom AI",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:02+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams?utm_source=api",
+   "descripcion": "Help law firms and in-house legal teams adopt Wansom AI, reach value quickly, and renew.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+   "empresa": "Wansom AI",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:02+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript?utm_source=api",
+   "descripcion": "Build the product lawyers use every day: Wansom AI’s research, drafting, and document workspace, from the Next.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Ivalua Consultant",
+   "empresa": "Modali Consulting",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:01+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/modali-consulting/jobs/ivalua-consultant-6909880317?utm_source=api",
+   "descripcion": "Modali Consulting implements Ivalua source-to-pay for private and public sector clients.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "AI Engineer (LLM Applications)",
+   "empresa": "Wansom AI",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:01+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api",
+   "descripcion": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Ivalua Solution Architect",
+   "empresa": "Modali Consulting",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:00+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/modali-consulting/jobs/ivalua-solution-architect-3476566819?utm_source=api",
+   "descripcion": "Modali Consulting implements Ivalua source-to-pay for private and public sector clients.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Ivalua Implementation PM",
+   "empresa": "Modali Consulting",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T21:41:00+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/modali-consulting/jobs/senior-ivalua-implementation-pm-3524483081?utm_source=api",
+   "descripcion": "Modali Consulting implements Ivalua source-to-pay for private and public sector clients.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sales Representative/Customer Service (Remote – LATAM) ",
+   "empresa": "Badichi Group LLC",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T20:17:39+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/badichi-group-llc/jobs/sales-representative?utm_source=api",
+   "descripcion": "Badichi Group LLC is seeking a motivated, proactive, and results-driven Sales Representative to join our remote team.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Cloud Security Expert (3-months, part-time)",
+   "empresa": "Virtasant",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-18T20:15:10+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/virtasant/jobs/cloud-security-expert-3-months-part-time?utm_source=api",
+   "descripcion": "About Virtasant Virtasant is a global technology services company with a network of over 4,000 technology professionals across 130+ countries.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
   {
    "titulo": "Business Development Representative",
    "empresa": "Floowi",
@@ -23,18 +203,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/floowi/jobs/business-development-representative?utm_source=api",
    "descripcion": "Floowi connects top LATAM professionals with leading U.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Sales Representative (Remote – LATAM) ",
-   "empresa": "Badichi Group LLC",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T16:23:25+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/badichi-group-llc/jobs/sales-representative?utm_source=api",
-   "descripcion": "Badichi Group LLC is seeking a motivated, proactive, and results-driven Sales Representative to join our remote team.",
    "rubro": "Comercio y ventas",
    "primer_empleo": false
   },
@@ -147,18 +315,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Senior Node.js Backend Developer (SIP/PSTN)",
-   "empresa": "AgilityFeat",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T09:27:14+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/agilityfeat/jobs/senior-node-js-backend-developer-sip-pstn?utm_source=api",
-   "descripcion": "Location: Remote from LatAm (preferred) Working hours: Full-time, aligned w/ Eastern or Central Time business hours (EST, CST), plus a scheduled on-call rotation.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Consultor Senior en Gestión de Vulnerabilidades (Remoto - Latam)",
    "empresa": "Quid Solutions",
    "localidad": "Remoto",
@@ -192,18 +348,6 @@
    "url": "https://himalayas.app/companies/hendrenai/jobs/gtm-automation-engineer-growth-engineer?utm_source=api",
    "descripcion": "HendrenAI is a U. S. -based, AI-native technology company building intelligent software platforms that transform how healthcare organizations operate.",
    "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Project Manager (Rare/Renal)",
-   "empresa": "Worldwide Clinical Trials",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-18T06:17:21+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/project-manager-rare-renal?utm_source=api",
-   "descripcion": "Join a global Contract Resource Organization (CRO) where innovation meets purpose.",
-   "rubro": "Salud",
    "primer_empleo": false
   },
   {
@@ -387,18 +531,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Senior DevSecOps Engineer",
-   "empresa": "Grow UP HR",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T18:05:17+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/grow-up-hr/jobs/senior-devsecops-engineer?utm_source=api",
-   "descripcion": "We are looking for a hands-on Senior DevSecOps Engineer to lead the secure deployment, operation, and continuous improvement of the firm's internally developed applications, cloud infrastructure, and software delivery environments.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Sr Software Engineer, Adult Education Platform",
    "empresa": "hireworks",
    "localidad": "Remoto",
@@ -409,18 +541,6 @@
    "descripcion": "About hireworks hireworks is building a community of top talent in key international markets by unlocking unparalleled access to positions at leading U.",
    "rubro": "Tecnología",
    "primer_empleo": false
-  },
-  {
-   "titulo": "Junior B2B Activation Manager",
-   "empresa": "RateHawk",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T17:13:18+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/ratehawk/jobs/junior-b2b-activation-manager-987148139?utm_source=api",
-   "descripcion": "Ratehawk is part of Emerging Travel Group - a pioneering travel-tech company also known for its two other brands, ZenHotels and Roundtrip, spanning over 220 markets worldwide.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
   },
   {
    "titulo": "Offensive Security Engineer – Web & API (Temporary)",
@@ -435,18 +555,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Asesor Senior de Ventas Educativas. Equipo - Team Elite",
-   "empresa": "TripleTen",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T14:30:24+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/tripleten/jobs/asesor-senior-de-ventas-educativas-equipo-team-elite?utm_source=api",
-   "descripcion": "Description 📚TripleTen es la Edtech #1 en Estados Unidos.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Business Development & Partnerships Associate",
    "empresa": "Toumana Consulting",
    "localidad": "Remoto",
@@ -455,18 +563,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/toumana-consulting/jobs/business-development-partnerships-associate?utm_source=api",
    "descripcion": "Toumana Consulting is a boutique marketing consultancy specializing in performance marketing, measurement and analytics, and marketing science.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Technical Leader (.NET)",
-   "empresa": "Somnio Software",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T09:30:00+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/somnio-software/jobs/technical-leader-net?utm_source=api",
-   "descripcion": "We are looking for a Tech Lead with strong . NET experience to lead the technical side of a short, well-scoped project.",
    "rubro": "Tecnología",
    "primer_empleo": false
   },
@@ -528,66 +624,6 @@
    "url": "https://himalayas.app/companies/keepgo/jobs/b2b-sales-closer-saas?utm_source=api",
    "descripcion": "This role is only for experienced B2B SaaS closers.",
    "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "#1053 - Revvity Signals ELN Specialist",
-   "empresa": "Venon Solutions",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T02:44:47+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/venon-solutions/jobs/1053-revvity-signals-eln-specialist?utm_source=api",
-   "descripcion": "Job brief - Opportunity only available for Latam Professionals.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "#1049 - LN Functional Consultant",
-   "empresa": "Venon Solutions",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T02:40:56+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/venon-solutions/jobs/1049-ln-functional-consultant?utm_source=api",
-   "descripcion": "Job Opportunity only available for professionals located in Latin America.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "US Benefits & Leave Specialist - Consultant (LATAM)",
-   "empresa": "A La C.A.R.T.E. Solutions",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T02:00:46+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/a-la-c-a-r-t-e-solutions/jobs/us-benefits-leave-specialist-consultant-latam?utm_source=api",
-   "descripcion": "About ALC ALC is a fully remote U. S.  firm that gives growing organizations expert accounting, CFO advisory, payroll and HR support.",
-   "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "#1051 - Logistics Business Analyst (Infor LN)",
-   "empresa": "Venon Solutions",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T01:55:39+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/venon-solutions/jobs/1051-logistics-business-analyst-infor-ln?utm_source=api",
-   "descripcion": "Job Opportunity only available for professionals located in Latin America.",
-   "rubro": "Transporte",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior Fullstack Developer (.NET / Vue)",
-   "empresa": "Somnio Software",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T01:29:52+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/somnio-software/jobs/senior-fullstack-developer-net-vue?utm_source=api",
-   "descripcion": "We are looking for a Senior Fullstack Developer with strong .",
-   "rubro": "Tecnología",
    "primer_empleo": false
   },
   {
@@ -684,18 +720,6 @@
    "url": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-87082870?utm_source=api",
    "descripcion": "About UBQ. io UBQ. io is a global technology service provider dedicated to building a more sustainable, independent, and equitable future.",
    "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Contract Full-Stack Engineer (Electron, TypeScript)",
-   "empresa": "FlexQ",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-16T01:14:04+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript?utm_source=api",
-   "descripcion": "We are FlexQ, a two-person team in Mexico City ().",
-   "rubro": "Tecnología",
    "primer_empleo": false
   }
  ]
