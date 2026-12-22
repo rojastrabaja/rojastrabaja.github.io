@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T02:56:16.893911+00:00",
+ "actualizado": "2026-12-22T16:18:15.967013+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -9,11 +9,71 @@
  },
  "resumen": {
   "encontradas": 73,
-  "vencidas_quitadas": 14,
-  "duplicadas_quitadas": 0,
-  "publicadas": 59
+  "vencidas_quitadas": 15,
+  "duplicadas_quitadas": 4,
+  "publicadas": 54
  },
  "ofertas": [
+  {
+   "titulo": "Sales Rep -- Logistics",
+   "empresa": "Spotter Labs",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-22T13:12:00+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-5799349199?utm_source=api",
+   "descripcion": "As a Sales Representative, your primary responsibility will be to recruit and onboard owner-operators to join our platform.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "#143717 - Full-Stack Software Engineer - Python/Java, APIs and React",
+   "empresa": "Lifted (an Upwork Company)",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-22T10:22:33+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/143717-full-stack-software-engineer-python-java-apis-and-react?utm_source=api",
+   "descripcion": "This is a full-stack software engineering role focused on building web applications that connect data to a front-end user interface for self-serve process and workflow automation.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Software Engineer (Headless CMS)",
+   "empresa": "Coderio",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-22T09:53:18+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/coderio-co/jobs/senior-software-engineer-headless-cms?utm_source=api",
+   "descripcion": "Buscamos Desarrolladores Sr.  de CMS Headless para sumarse al equipo de desarrollo de un nuevo portal autenticado para asesores financieros de una firma global de gestión patrimonial privada.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Customer Success Analyst - LaTAm",
+   "empresa": "GOBOTS SOLUCOES INTELIGENTES LTDA",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-22T08:34:15+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/gobots-solucoes-inteligentes-ltda/jobs/customer-success-analyst-latam?utm_source=api",
+   "descripcion": "¿A quién buscamos?  Buscamos a alguien con mucha energía, mirada estratégica y actitud proactiva, que tenga ganas de generar un impacto real en la experiencia y los resultados de nuestros clientes.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Customer Support Specialist",
+   "empresa": "Mize",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-22T04:41:54+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mize/jobs/customer-support-specialist?utm_source=api",
+   "descripcion": "Description Mize is a dynamic Fintech-travel startup headquartered in Tel Aviv, with a global presence in Argentina, Spain, the UK, the US, and India.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": true
+  },
   {
    "titulo": "Gaming RL – Game Build Review | Global Freelance Opportunity",
    "empresa": "Deccan AI",
@@ -423,18 +483,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Senior Software Test Engineer (STE)",
-   "empresa": "Bydrec",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-20T13:37:14+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/bydrec/jobs/senior-software-test-engineer-ste?utm_source=api",
-   "descripcion": "Excellent opportunity to work REMOTELY with a U. S.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Clinic Dispatching Assistant",
    "empresa": "Latino Legends",
    "localidad": "Remoto",
@@ -599,114 +647,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/codeminders/jobs/frontend-software-engineer-react-graphql-ai-tools-mexico-south-america?utm_source=api",
    "descripcion": "We are looking for an experienced Frontend Software Engineer to join a long-term project with a US-based cybersecurity company.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Licensing Coordinator (Contractor)",
-   "empresa": "Duolingo",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-20T02:52:31+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/duolingo/jobs/licensing-coordinator-contractor?utm_source=api",
-   "descripcion": "Our mission at Duolingo is to develop the best education in the world and make it universally available.",
-   "rubro": "Agro",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Sales Representative (LATAM)",
-   "empresa": "5C Company LLC",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-20T02:41:01+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/5c-company-llc/jobs/sales-representative-latam-5402234451?utm_source=api",
-   "descripcion": "This position is open to candidates based in LATAM.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Technical Architect, Value Platforms - Splunk",
-   "empresa": "Cisco",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-20T01:47:15+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/cisco/jobs/technical-architect-value-platforms-splunk?utm_source=api",
-   "descripcion": "The application window is expected to close on: 01/17/2027 Frequent Travel and in-person customer/partner meetings are required for this role.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Product Manager, Data Platform",
-   "empresa": "Enveritas",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-20T01:30:14+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/enveritas/jobs/product-manager-data-platform?utm_source=api",
-   "descripcion": "About the role Do you want to work for a mission-driven non-profit, building data products that improve the livelihoods of smallholder coffee farmers?",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Key Account Manager Junior- FRANUI LATAM",
-   "empresa": "Chocolates Rapanui",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-20T00:40:48+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/chocolates-rapanui/jobs/key-account-manager-junior-franui-latam-3470877236?utm_source=api",
-   "descripcion": "Somos Rapanui, una familia de tradición chocolatera y una casa de creadores.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Customer Success Specialist",
-   "empresa": "Netrix Global",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-20T00:21:14+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/netrix-global/jobs/customer-success-specialist?utm_source=api",
-   "descripcion": "About The Opportunity Netrix Global is seeking a highly organized and detail-oriented Customer Success Specialist to support customer adoption, engagement, and satisfaction by serving as a primary point of contact for day-to-day customer needs, coordinating issue resolution, and helping customers re",
-   "rubro": "Atención al cliente",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Native Australian English Speakers - Remote Freelance Audio Project",
-   "empresa": "Deccan AI",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T23:44:02+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/deccan-ai/jobs/native-australian-english-speakers-remote-freelance-audio-project?utm_source=api",
-   "descripcion": "About the Project: Deccan AI is looking for native Australian English speakers currently residing in Australia to participate in a voice recording project for AI module training.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Native British English Speakers - Remote Freelance Audio Project",
-   "empresa": "Deccan AI",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T23:44:02+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/deccan-ai/jobs/native-british-english-speakers-remote-freelance-audio-project?utm_source=api",
-   "descripcion": "About the Project: Deccan AI is looking for native British English speakers currently residing in the UK to participate in a voice recording project for AI module training.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Senior Community Manager",
-   "empresa": "The Lonely Entrepreneur",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T23:44:01+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/senior-community-manager?utm_source=api",
-   "descripcion": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
    "rubro": "Tecnología",
    "primer_empleo": false
   },
