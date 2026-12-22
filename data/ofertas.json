@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T18:21:35.016519+00:00",
+ "actualizado": "2026-12-22T02:56:16.893911+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -10,10 +10,70 @@
  "resumen": {
   "encontradas": 73,
   "vencidas_quitadas": 14,
-  "duplicadas_quitadas": 1,
-  "publicadas": 58
+  "duplicadas_quitadas": 0,
+  "publicadas": 59
  },
  "ofertas": [
+  {
+   "titulo": "Gaming RL – Game Build Review | Global Freelance Opportunity",
+   "empresa": "Deccan AI",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-21T21:39:55+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/deccan-ai/jobs/gaming-rl-game-build-review-global-freelance-opportunity?utm_source=api",
+   "descripcion": "We are looking for 25 freelancers globally (India & International) with experience in Game Development or Game Design for an exciting Gaming RL project!",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Chief of Staff",
+   "empresa": "Cozl Labs",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-21T21:39:54+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff?utm_source=api",
+   "descripcion": "The role Cozl is a causal AI startup.  We help consumer brands find out which customers actually respond to a discount or offer, so they stop paying people who would have bought anyway.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "#141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ",
+   "empresa": "Lifted (an Upwork Company)",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-21T20:17:22+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq?utm_source=api",
+   "descripcion": "The contractor will serve as a Zuora consultant whose main focus is Zuora Billing, with working-level experience in Zuora Payments and in integrating Zuora with Salesforce.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Android Engineer",
+   "empresa": "Sporty Group",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-21T19:40:23+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/sporty-group/jobs/senior-android-engineer?utm_source=api",
+   "descripcion": "About the role As an Android Engineer at Sporty you’ll be responsible for applying the latest and greatest technologies and frameworks to ensure a smooth user experience for a massive user base.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "MSR Project - Spanish (LATAM) Quality Control",
+   "empresa": "Welo Global",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-21T18:20:25+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/welo-global/jobs/msr-project-spanish-latam-quality-control?utm_source=api",
+   "descripcion": "Note: If you have already completed and still active in following Project/Role Project Lyra Spanish (LATAM) Culture Expert, Spanish (LATAM) Quality Control Specialist - Project Lyra please do not apply for this role, concurrent participation in this and the above projects is not allowed.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
   {
    "titulo": "Record POV videos at home, flexible schedule",
    "empresa": "Mindrift",
@@ -648,54 +708,6 @@
    "url": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/senior-community-manager?utm_source=api",
    "descripcion": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Community Manager",
-   "empresa": "The Lonely Entrepreneur",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T23:44:00+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/community-manager?utm_source=api",
-   "descripcion": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Senior Small Business Sales Specialist",
-   "empresa": "The Lonely Entrepreneur",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T23:44:00+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/senior-small-business-sales-specialist?utm_source=api",
-   "descripcion": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Small Business Sales Specialist",
-   "empresa": "The Lonely Entrepreneur",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T23:44:00+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist?utm_source=api",
-   "descripcion": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Digital Marketing Manager",
-   "empresa": "The Lonely Entrepreneur",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-19T23:43:59+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-manager?utm_source=api",
-   "descripcion": "The Lonely Entrepreneur exists because founders are overwhelmed, isolated, and unsure who to trust—especially in an AI-driven economy.",
-   "rubro": "Diseño y marketing",
    "primer_empleo": false
   },
   {
