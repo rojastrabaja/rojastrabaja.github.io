@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T15:59:21.521795+00:00",
+ "actualizado": "2026-12-24T21:04:07.854876+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -9,11 +9,107 @@
  },
  "resumen": {
   "encontradas": 71,
-  "vencidas_quitadas": 11,
-  "duplicadas_quitadas": 2,
-  "publicadas": 58
+  "vencidas_quitadas": 12,
+  "duplicadas_quitadas": 4,
+  "publicadas": 55
  },
  "ofertas": [
+  {
+   "titulo": "Dream Getaway Consultant",
+   "empresa": "Sweetcarolinatravels",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T17:08:13+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/dream-getaway-consultant-828185413?utm_source=api",
+   "descripcion": "✨ About the Role Are you passionate about travel, experiences, and helping others plan unforgettable getaways?",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Audio Engineer - Fully Remote - AI Trainer",
+   "empresa": "Mercor",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T16:29:27+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer?utm_source=api",
+   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sr Data Engineer ( Snowflake )",
+   "empresa": "Coderio",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T16:12:39+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/coderio-co/jobs/sr-data-engineer-snowflake?utm_source=api",
+   "descripcion": "🌍 About Us Coderio designs and delivers scalable digital solutions for global companies.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Corporate Finance & Financial Modeling Expert",
+   "empresa": "Prointegrate",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T15:54:05+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/prointegrate/jobs/corporate-finance-financial-modeling-expert?utm_source=api",
+   "descripcion": "Role Title: Corporate Finance & Financial Modeling Expert Role Type: Contractor Location: Remote - US/Canada preferred; UK and Latin America also considered Pay: $60-120/hr.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Remote Travel Customer Representative",
+   "empresa": "Sweetcarolinatravels",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T15:52:34+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-travel-customer-representative-7429276093?utm_source=api",
+   "descripcion": "We are seeking a Remote Travel Customer Representative to support travelers before, during, and after their trips.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Audiobook Reviewer - Fully Remote | Upto $20/hr",
+   "empresa": "Mercor",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T15:51:59+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mercor/jobs/audiobook-reviewer-fully-remote-upto-20-hr?utm_source=api",
+   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "rubro": "Tecnología",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Customer Support Escalation Specialist",
+   "empresa": "DistroKid",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T13:50:32+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/distrokid/jobs/customer-support-escalation-specialist?utm_source=api",
+   "descripcion": "At DistroKid, we help artists share their music with the world.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Inside Sales (Remote | LATAM Only)",
+   "empresa": "Purple",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-24T13:31:04+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/gowithpurple/jobs/inside-sales-remote-latam-only?utm_source=api",
+   "descripcion": "Summary: We're hiring an Inside Sales for a growing U.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
   {
    "titulo": "#1057 - AI Engineer",
    "empresa": "Venon Solutions",
@@ -567,126 +663,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Data Engineer Senior",
-   "empresa": "Stefanini",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T06:20:08+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/stefanini/jobs/data-engineer-senior?utm_source=api",
-   "descripcion": "¡Sé parte de Stefanini!  En Stefanini somos más de 30.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Staff Data Engineer",
-   "empresa": "Alpaca",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T06:19:27+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/alpaca/jobs/staff-data-engineer?utm_source=api",
-   "descripcion": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Oracle MDW Sr. (R)",
-   "empresa": "Acciona IT",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T05:53:09+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/acciona-it/jobs/oracle-mdw-sr-r?utm_source=api",
-   "descripcion": "Buscamos un Administrador Oracle Middleware Senior, con experiencia sólida en Oracle E-Business Suite (EBS), para participar en un proyecto estratégico de migración, estabilización y posterior administración de plataformas e integraciones críticas.",
-   "rubro": "Administración",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Remote Paid Media Specialist (Brazil)",
-   "empresa": "Brafton",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T05:27:40+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/brafton/jobs/remote-paid-media-specialist-brazil?utm_source=api",
-   "descripcion": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior Database Consultant ( Postgres )",
-   "empresa": "Pythian",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T05:24:44+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/pythian/jobs/senior-database-consultant-postgres?utm_source=api",
-   "descripcion": "Why Pythian: At Pythian, we are experts in strategic database and analytics services, driving digital transformation and operational excellence.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Customer Onboarding Specialist - 100% Remote - LATAM",
-   "empresa": "Hostaway",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T04:52:47+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hostaway/jobs/customer-onboarding-specialist-100-remote-latam-1203845154?utm_source=api",
-   "descripcion": "NOTE: This is a FULLY remote role, but the candidate must be within LATAM to collaborate with their team, peers, and internal customers.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Workflow Implementation Engineer",
-   "empresa": "Hire Hangar",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T02:55:48+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/workflow-implementation-engineer-169210817?utm_source=api",
-   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Business Development Manager - AdTech",
-   "empresa": "Yodo1",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T02:23:42+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/yodo1/jobs/business-development-manager-adtech?utm_source=api",
-   "descripcion": "🌍 Work From Anywhere 🌍 You will: Own the full sales cycle and win new game studio partners for our ad monetization and user acquisition products Must have: B2B sales or business development experience in ad tech, mobile games or SaaS, and a track record of hitting targets WHO WE ARE | WHAT WE DO At ",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior AI Platform Engineer",
-   "empresa": "Hire Hangar",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T01:57:45+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/senior-ai-platform-engineer-8058737113?utm_source=api",
-   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Social Media & Video Specialist",
-   "empresa": "Hire Hangar",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-23T01:27:12+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/social-media-video-specialist?utm_source=api",
-   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
    "titulo": "Senior React Full-stack Developer",
    "empresa": "lemon.io",
    "localidad": "Remoto",
@@ -696,18 +672,6 @@
    "url": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer-2233967012?utm_source=api",
    "descripcion": "helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Site Reliability Engineer Jr",
-   "empresa": "Empresa en Get on Board",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-17T18:40:52+00:00",
-   "fuente": "Get on Board",
-   "url": "https://www.getonbrd.com/jobs/site-reliability-engineer-jr-grupo-mariposa-remote",
-   "rubro": "Tecnología",
-   "descripcion": "Título en Ingeniería en Informática, Sistemas, Computación o carrera afín.- Al menos 1 año de experiencia en operación de plataformas cloud, observabilidad, soporte de producción o SRE.-   Conocimientos en Google Cloud Platform (GKE, balanceo de carga, IAM) y/o Microsoft Azure (AKS, Azure Monitor).",
    "primer_empleo": false
   }
  ]
