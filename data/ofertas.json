@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:05:26.097090+00:00",
+ "actualizado": "2026-12-24T02:01:56.831617+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -10,10 +10,118 @@
  "resumen": {
   "encontradas": 73,
   "vencidas_quitadas": 14,
-  "duplicadas_quitadas": 1,
-  "publicadas": 58
+  "duplicadas_quitadas": 0,
+  "publicadas": 59
  },
  "ofertas": [
+  {
+   "titulo": "JR-243552 Salesforce Technical Business Analyst",
+   "empresa": "Customertimes",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T23:31:07+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/customertimes/jobs/jr-243552-salesforce-technical-business-analyst?utm_source=api",
+   "descripcion": "Hello, our name is Customertimes, but you can call us CT.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Corporate Designer - Aesthetics Specialist",
+   "empresa": "Mercor",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T23:17:05+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mercor/jobs/corporate-designer-aesthetics-specialist?utm_source=api",
+   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Android Developer - macOS Specialist",
+   "empresa": "Mercor",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T23:13:20+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-4551858102?utm_source=api",
+   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Executive Assistant - Bookkeeping Support",
+   "empresa": "Veta Virtual",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T21:44:40+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/veta-virtual/jobs/executive-assistant-bookkeeping-support?utm_source=api",
+   "descripcion": "Launch Your Next Successful Chapter with Veta Virtual!",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Creative Strategist, Healthcare",
+   "empresa": "Power Digital Marketing",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T20:08:03+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/power-digital-marketing/jobs/creative-strategist-healthcare?utm_source=api",
+   "descripcion": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Software Developer – Junior to Senior (LATAM)",
+   "empresa": "NetForemost, Inc",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T15:48:03+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/netforemost-inc/jobs/software-developer-junior-to-senior-latam?utm_source=api",
+   "descripcion": "This is a remote position.  Software Developer – Junior to Senior (LATAM) Remote – Latin America only · Contractor We’re expanding our talent network across LATAM for upcoming client projects.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Product Lead",
+   "empresa": "EMCD",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T15:38:44+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/emcd/jobs/product-lead?utm_source=api",
+   "descripcion": "At EMCD, we believe that expertise, initiative, and collaboration drive meaningful results.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Data Analyst",
+   "empresa": "Consultec-TI",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T14:39:21+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/consultec-ti/jobs/data-analyst?utm_source=api",
+   "descripcion": "En CONSULTEC, nos encontramos en la búsqueda de un Data Analyst con experiencia en Business Intelligence y analítica de productos digitales, capaz de transformar datos en información estratégica para la toma de decisiones, identificar oportunidades de mejora y contribuir al crecimiento del negocio a",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Observability & Monitoring Engineer – Bilingual (Remote-LATAM)",
+   "empresa": "Pearster",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T13:52:26+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/pearster/jobs/senior-observability-monitoring-engineer-bilingual-remote-latam?utm_source=api",
+   "descripcion": "Senior Observability & Monitoring Engineer – Bilingual (Remote-LATAM) Spoiler: This is where your next big move begins.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
   {
    "titulo": "Design Content Producer, Healthcare",
    "empresa": "Power Digital Marketing",
@@ -219,6 +327,18 @@
    "primer_empleo": false
   },
   {
+   "titulo": "Oracle MDW Sr. (R)",
+   "empresa": "Acciona IT",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T05:53:09+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/acciona-it/jobs/oracle-mdw-sr-r?utm_source=api",
+   "descripcion": "Buscamos un Administrador Oracle Middleware Senior, con experiencia sólida en Oracle E-Business Suite (EBS), para participar en un proyecto estratégico de migración, estabilización y posterior administración de plataformas e integraciones críticas.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
+  {
    "titulo": "Remote Paid Media Specialist (Brazil)",
    "empresa": "Brafton",
    "localidad": "Remoto",
@@ -255,6 +375,18 @@
    "primer_empleo": false
   },
   {
+   "titulo": "Workflow Implementation Engineer",
+   "empresa": "Hire Hangar",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T02:55:48+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/workflow-implementation-engineer-169210817?utm_source=api",
+   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
    "titulo": "Business Development Manager - AdTech",
    "empresa": "Yodo1",
    "localidad": "Remoto",
@@ -264,6 +396,66 @@
    "url": "https://himalayas.app/companies/yodo1/jobs/business-development-manager-adtech?utm_source=api",
    "descripcion": "🌍 Work From Anywhere 🌍 You will: Own the full sales cycle and win new game studio partners for our ad monetization and user acquisition products Must have: B2B sales or business development experience in ad tech, mobile games or SaaS, and a track record of hitting targets WHO WE ARE | WHAT WE DO At ",
    "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior AI Platform Engineer",
+   "empresa": "Hire Hangar",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T01:57:45+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/senior-ai-platform-engineer-8058737113?utm_source=api",
+   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Social Media & Video Specialist",
+   "empresa": "Hire Hangar",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T01:27:12+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/social-media-video-specialist?utm_source=api",
+   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Couples Therapist",
+   "empresa": "OurRitual",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T01:20:32+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/ourritual/jobs/couples-therapist?utm_source=api",
+   "descripcion": "Are you a passionate couples therapist eager to make a meaningful impact?",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sales Manager",
+   "empresa": "Hire Hangar",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T00:59:21+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/sales-manager-3814672610?utm_source=api",
+   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Full Stack Engineer",
+   "empresa": "Hire Hangar",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-23T00:57:45+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/full-stack-engineer?utm_source=api",
+   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
+   "rubro": "Tecnología",
    "primer_empleo": false
   },
   {
@@ -299,6 +491,18 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/job-duck/jobs/v108c-personal-injury-case-manager-vii?utm_source=api",
    "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "WordPress Developer",
+   "empresa": "Hire Hangar",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-22T23:59:03+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/wordpress-developer-4619707825?utm_source=api",
+   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
    "rubro": "Tecnología",
    "primer_empleo": false
   },
@@ -348,6 +552,18 @@
    "url": "https://himalayas.app/companies/jobsity/jobs/interior-design-visualizer-ai-powered-graphic-design?utm_source=api",
    "descripcion": "About the Role Are you passionate about interior design, visual storytelling, and the creative possibilities of artificial intelligence?",
    "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "International Legal Research Group",
+   "empresa": "Center for International Sustainable Development Law",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-22T21:40:11+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/center-for-international-sustainable-development-law/jobs/international-legal-research-group?utm_source=api",
+   "descripcion": "INVITATION TO APPLY DEADLINE: 1 October 2016 Are you interested in how economic, human rights and environmental law come together for just and sustainable development?",
+   "rubro": "Tecnología",
    "primer_empleo": false
   },
   {
@@ -459,30 +675,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Chief of Staff",
-   "empresa": "Cozl Labs",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T18:32:59+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff?utm_source=api",
-   "descripcion": "The role Cozl is a causal AI startup.  We help consumer brands find out which customers actually respond to a discount or offer, so they stop paying people who would have bought anyway.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "V105 - Personal Injury Litigation Assistant",
-   "empresa": "Job Duck",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T16:56:30+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/job-duck/jobs/v105-personal-injury-litigation-assistant?utm_source=api",
-   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
    "titulo": "[8SO] Senior Infrastructure Engineer – Entra, LDAP & PKI",
    "empresa": "Software Mind",
    "localidad": "Remoto",
@@ -516,186 +708,6 @@
    "url": "https://himalayas.app/companies/asapp/jobs/lead-data-engineer?utm_source=api",
    "descripcion": "At ASAPP, our mission is simple: deliver the best AI-powered customer experience—faster than anyone else.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "V108C  Personal Injury Case Manager X",
-   "empresa": "Job Duck",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T14:53:38+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/job-duck/jobs/v108c-personal-injury-case-manager-x?utm_source=api",
-   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Global Head of Compliance",
-   "empresa": "Alpaca",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T14:12:14+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/alpaca/jobs/global-head-of-compliance?utm_source=api",
-   "descripcion": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "V108C  Personal Injury Case Manager VI",
-   "empresa": "Job Duck",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T14:01:34+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/job-duck/jobs/v108c-personal-injury-case-manager-vi?utm_source=api",
-   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "V108C Personal Injury Case Manager V",
-   "empresa": "Job Duck",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T14:01:11+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/job-duck/jobs/v108c-personal-injury-case-manager-v?utm_source=api",
-   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Sales Rep -- Logistics",
-   "empresa": "Spotter Labs",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T13:12:00+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-5799349199?utm_source=api",
-   "descripcion": "As a Sales Representative, your primary responsibility will be to recruit and onboard owner-operators to join our platform.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "#143717 - Full-Stack Software Engineer - Python/Java, APIs and React",
-   "empresa": "Lifted (an Upwork Company)",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T10:22:33+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/143717-full-stack-software-engineer-python-java-apis-and-react?utm_source=api",
-   "descripcion": "This is a full-stack software engineering role focused on building web applications that connect data to a front-end user interface for self-serve process and workflow automation.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior Software Engineer (Headless CMS)",
-   "empresa": "Coderio",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T09:53:18+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/coderio-co/jobs/senior-software-engineer-headless-cms?utm_source=api",
-   "descripcion": "Buscamos Desarrolladores Sr.  de CMS Headless para sumarse al equipo de desarrollo de un nuevo portal autenticado para asesores financieros de una firma global de gestión patrimonial privada.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Customer Success Analyst - LaTAm",
-   "empresa": "GOBOTS SOLUCOES INTELIGENTES LTDA",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T08:34:15+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/gobots-solucoes-inteligentes-ltda/jobs/customer-success-analyst-latam?utm_source=api",
-   "descripcion": "¿A quién buscamos?  Buscamos a alguien con mucha energía, mirada estratégica y actitud proactiva, que tenga ganas de generar un impacto real en la experiencia y los resultados de nuestros clientes.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Customer Support Specialist",
-   "empresa": "Mize",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T04:41:54+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mize/jobs/customer-support-specialist?utm_source=api",
-   "descripcion": "Description Mize is a dynamic Fintech-travel startup headquartered in Tel Aviv, with a global presence in Argentina, Spain, the UK, the US, and India.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "#141589 - Zuora Billing & Integration Consultant (Salesforce Revenue Cloud / CPQ",
-   "empresa": "Lifted (an Upwork Company)",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-21T20:17:22+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq?utm_source=api",
-   "descripcion": "The contractor will serve as a Zuora consultant whose main focus is Zuora Billing, with working-level experience in Zuora Payments and in integrating Zuora with Salesforce.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior Android Engineer",
-   "empresa": "Sporty Group",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-21T19:40:23+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/sporty-group/jobs/senior-android-engineer?utm_source=api",
-   "descripcion": "About the role As an Android Engineer at Sporty you’ll be responsible for applying the latest and greatest technologies and frameworks to ensure a smooth user experience for a massive user base.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "MSR Project - Spanish (LATAM) Quality Control",
-   "empresa": "Welo Global",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-21T18:20:25+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/welo-global/jobs/msr-project-spanish-latam-quality-control?utm_source=api",
-   "descripcion": "Note: If you have already completed and still active in following Project/Role Project Lyra Spanish (LATAM) Culture Expert, Spanish (LATAM) Quality Control Specialist - Project Lyra please do not apply for this role, concurrent participation in this and the above projects is not allowed.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Record POV videos at home, flexible schedule",
-   "empresa": "Mindrift",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-21T13:17:54+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-4661799630?utm_source=api",
-   "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Software Engineer / Analytics Engineer",
-   "empresa": "Grow UP HR",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-21T08:42:18+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/grow-up-hr/jobs/software-engineer-analytics-engineer?utm_source=api",
-   "descripcion": "We are looking for a hands-on Senior Software Engineer / Analytics Engineer to join the firm’s data analytics team and act as its technical lead as the team grows.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Corporate Finance & Financial Modeling Expert - REMOTE",
-   "empresa": "ELITEBRAIN",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-21T06:50:18+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/elitebrain/jobs/corporate-finance-financial-modeling-expert-remote?utm_source=api",
-   "descripcion": "Key Responsibilities • Build realistic financial work environments containing business context, financial data, reference documents, and supporting working files.",
-   "rubro": "Administración",
    "primer_empleo": false
   },
   {
