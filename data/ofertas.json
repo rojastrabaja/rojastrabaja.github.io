@@ -1,19 +1,103 @@
 {
- "actualizado": "2026-12-25T16:04:27.716850+00:00",
+ "actualizado": "2026-12-26T01:54:22.173626+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
   "Jooble": 0,
   "Himalayas": 60,
-  "Get on Board": 10
+  "Get on Board": "error: HTTP Error 403: Forbidden"
  },
  "resumen": {
-  "encontradas": 70,
-  "vencidas_quitadas": 11,
-  "duplicadas_quitadas": 0,
+  "encontradas": 60,
+  "vencidas_quitadas": 0,
+  "duplicadas_quitadas": 1,
   "publicadas": 59
  },
  "ofertas": [
+  {
+   "titulo": "Product Manager",
+   "empresa": "MailerLite",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-25T17:27:43+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mailerlite/jobs/product-manager?utm_source=api",
+   "descripcion": "MailerLite is one of the fastest-growing email marketing services.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Data Analyst",
+   "empresa": "Tort Experts",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-25T16:59:22+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/tort-experts/jobs/data-analyst?utm_source=api",
+   "descripcion": "About Tort Experts At Tort Experts, we are redefining the landscape of performance marketing in the legal sector.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Network Automation Engineer, GPU Cloud Infrastructure",
+   "empresa": "Corvex",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-25T16:58:12+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure?utm_source=api",
+   "descripcion": "The role We're hiring a Network Automation Engineer to make our network build itself.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Analytical Evaluator - AI Feedback - AI Trainer",
+   "empresa": "Mercor",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-25T16:34:54+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mercor/jobs/analytical-evaluator-ai-feedback-ai-trainer?utm_source=api",
+   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Laserfiche Technical Solutions Specialist - Brasil, Mexico, Peru , Argentina 200",
+   "empresa": "Softgic",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-25T15:47:44+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/softgic/jobs/laserfiche-technical-solutions-specialist-brasil-mexico-peru-argentina-200?utm_source=api",
+   "descripcion": "This is a remote position.  At Softgic, we are looking for a Technical Solutions Specialist with experience in Laserfiche, business process automation, electronic forms, and document management systems.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Financial Analyst - AI Trainer",
+   "empresa": "Mercor",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-25T15:36:27+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mercor/jobs/financial-analyst-ai-trainer-3661982910?utm_source=api",
+   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Business Development Manager (SaaS/ Mining / Sales) - Remote",
+   "empresa": "GATESOURCE HR",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-25T13:30:50+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/gatesource-hr/jobs/business-development-manager-saas-mining-sales-remote?utm_source=api",
+   "descripcion": "At GateSource HR, we are partnering with a Vancouver-headquartered clean technology company that applies machine learning to mining operations.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
   {
    "titulo": "Oracle HCM Specialist",
    "empresa": "ioet",
@@ -624,90 +708,6 @@
    "url": "https://himalayas.app/companies/peoplelift/jobs/bilingual-sales-development-representative?utm_source=api",
    "descripcion": "About PeopleLift PeopleLift builds high quality talent pipelines.",
    "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Brand Content & Social Media Manager",
-   "empresa": "Hire Hangar",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T00:33:23+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/brand-content-social-media-manager?utm_source=api",
-   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Software Engineer, Embedded Systems (AI Task Creation)",
-   "empresa": "G2i Inc.",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T00:23:56+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation?utm_source=api",
-   "descripcion": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in embedded systems.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "1226 - 251MUL - Claims Operations Manager",
-   "empresa": "TalentCross",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T00:12:35+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/talentcross/jobs/1226-251mul-claims-operations-manager?utm_source=api",
-   "descripcion": "Claims Operations Manager Salary: $2,700 to $3,200 USD/month Location: 100% Remote | LATAM-based candidates only Job Type: Full-Time Experience Level: Senior | 5+ Years of Experience Schedule: Monday to Friday, 9 AM to 6 PM ET About TalentCross TalentCross connects talented professionals across Lati",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "GTM Executive Assistant | $1.5K - $2K USD Base monthly + Remote | Exciting AI-na",
-   "empresa": "UPROSPECT",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-24T23:07:48+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/uprospect/jobs/gtm-executive-assistant-1-5k-2k-usd-base-monthly-remote-exciting-ai-na?utm_source=api",
-   "descripcion": "Our client is hiring an Executive Assistant with a strong sales and marketing profile to support the founder and drive business growth.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Desarrollador Java/Quarkus Junior",
-   "empresa": "Softtek",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-24T22:59:21+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/softtek/jobs/desarrollador-java-quarkus-junior?utm_source=api",
-   "descripcion": "Desarrollador Java Jr Descripcion de puesto • Estudiantes o graduados de las carreras de Sistemas • Java 17 (excluyente) • Java Persistence API (JPA) • Hibernate • Quarkus (excluyente) • Experiencia en Desarrollo backend • Experiencia en Integraciones • Mantenimiento y soporte • Experiencia en Desar",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "DevOps Engineer",
-   "empresa": "Spyrosoft Ltd",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-24T22:55:11+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/devops-engineer?utm_source=api",
-   "descripcion": "Contract duration: 6 months Role Summary We’re looking for a hands-on DevOps Engineer to operate and improve the Azure environments and release pipelines that engineering teams rely on.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Customer Success Engineer - AI SaaS",
-   "empresa": "Mercor",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-24T22:13:21+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mercor/jobs/customer-success-engineer-ai-saas?utm_source=api",
-   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "rubro": "Atención al cliente",
    "primer_empleo": false
   },
   {
