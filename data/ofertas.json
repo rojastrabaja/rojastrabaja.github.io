@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T15:24:02.207862+00:00",
+ "actualizado": "2026-12-26T19:47:59.759005+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -10,8 +10,8 @@
  "resumen": {
   "encontradas": 70,
   "vencidas_quitadas": 10,
-  "duplicadas_quitadas": 0,
-  "publicadas": 60
+  "duplicadas_quitadas": 3,
+  "publicadas": 57
  },
  "ofertas": [
   {
@@ -684,42 +684,6 @@
    "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation?utm_source=api",
    "descripcion": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in machine learning and accelerators.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)",
-   "empresa": "G2i Inc.",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T02:46:36+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation?utm_source=api",
-   "descripcion": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in networks, product and enterprise systems.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Business Analyst",
-   "empresa": "Nimble Gravity",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T02:41:28+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/nimble-gravity/jobs/business-analyst?utm_source=api",
-   "descripcion": "We’re a data, AI and digital engineering consultancy.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Fractional Head of Finance",
-   "empresa": "RevenueBase Inc",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T02:37:54+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/revenuebase-inc/jobs/fractional-head-of-finance?utm_source=api",
-   "descripcion": "About RevenueBase We're building the data infrastructure that makes AI agents trustworthy instead of error-prone.",
-   "rubro": "Administración",
    "primer_empleo": false
   },
   {
