@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-27T15:46:34.422742+00:00",
+ "actualizado": "2026-12-27T20:15:25.777089+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
   "Jooble": 0,
   "Himalayas": 60,
-  "Get on Board": "error: HTTP Error 403: Forbidden"
+  "Get on Board": 9
  },
  "resumen": {
-  "encontradas": 60,
-  "vencidas_quitadas": 0,
+  "encontradas": 69,
+  "vencidas_quitadas": 9,
   "duplicadas_quitadas": 0,
   "publicadas": 60
  },
