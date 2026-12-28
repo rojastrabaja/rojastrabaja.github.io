@@ -1,19 +1,91 @@
 {
- "actualizado": "2026-12-28T01:48:22.677748+00:00",
+ "actualizado": "2026-12-28T19:34:21.008681+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
   "Jooble": 0,
   "Himalayas": 60,
-  "Get on Board": 9
+  "Get on Board": 6
  },
  "resumen": {
-  "encontradas": 69,
-  "vencidas_quitadas": 9,
+  "encontradas": 66,
+  "vencidas_quitadas": 7,
   "duplicadas_quitadas": 0,
-  "publicadas": 60
+  "publicadas": 59
  },
  "ofertas": [
+  {
+   "titulo": "PPC specialist (Google, Meta Ads)",
+   "empresa": "RapidDev",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-28T14:37:56+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/rapiddev/jobs/ppc-specialist-google-meta-ads?utm_source=api",
+   "descripcion": "Hello, future colleague!  RapidDev builds and scales custom software, AI solutions, and growth systems that drive real business results.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Principal Platform Engineer (Java / TypeScript Microservices, AI-Built)",
+   "empresa": "High 5 Games",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-28T04:07:18+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/high-5-games/jobs/principal-platform-engineer-java-typescript-microservices-ai-built?utm_source=api",
+   "descripcion": "High 5 Casino and Lucky Bits Vegas are our own social and sweepstakes casinos, full of slots from our own studio, including Da Vinci Diamonds.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Head of Compliance",
+   "empresa": "Clera",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-28T03:18:16+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/head-of-compliance-8537679495?utm_source=api",
+   "descripcion": "About the Role Lead the compliance program for a fintech focused on cross-border payments and digital assets.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Drug Discovery Scientist - PhD - AI Trainer",
+   "empresa": "Mercor",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-28T03:07:20+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mercor/jobs/drug-discovery-scientist-phd-ai-trainer-3562113197?utm_source=api",
+   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+   "rubro": "Salud",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sales Engineer",
+   "empresa": "RapidDev",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-27T21:57:18+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer?utm_source=api",
+   "descripcion": "Sales Engineer (Senior Systems & AI Architecture) We are hiring a Sales Engineer to partner directly with our sales team during the pre-sales process and lead technical discovery for complex software projects.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "E-commerce Marketplace Manager – Growth & Operations",
+   "empresa": "Resourceful Talent Group",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-27T14:25:59+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/resourceful-talent-group/jobs/e-commerce-marketplace-manager-growth-operations?utm_source=api",
+   "descripcion": "We are looking for an experienced, proactive, and detail-oriented E-commerce Marketplace Manager to support our client, an established US-based consumer products company with a strong retail and e-commerce presence, in expanding its digital footprint, diversifying its online sales channels, and stre",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
   {
    "titulo": "Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS",
    "empresa": "Grupo Ceta",
@@ -25,30 +97,6 @@
    "descripcion": "Importante Empresa de ElectrodomésticosLogística busca urgente personal para Call Center.",
    "rubro": "Atención al cliente",
    "primer_empleo": true
-  },
-  {
-   "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
-   "empresa": "Mercor",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-27T11:22:43+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time?utm_source=api",
-   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Finance Professional - Fully Remote | Upto $80/hr",
-   "empresa": "Mercor",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-27T11:14:08+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mercor/jobs/finance-professional-fully-remote-upto-80-hr?utm_source=api",
-   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "rubro": "Administración",
-   "primer_empleo": false
   },
   {
    "titulo": "Metal Sales Executive – Steel & Aluminum (Part-Time / Commission-Based)",
@@ -120,18 +168,6 @@
    "url": "https://himalayas.app/companies/grupo-ceta/jobs/coordinador-operativo-logistico-part-time-remoto?utm_source=api",
    "descripcion": "🙌 En Ceta Capital Humano nos encontramos en la búsqueda de un Coordinador Operativo Logistico para incorporarse a una importante empresa logistica ubicada en Retiro.",
    "rubro": "Transporte",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Backend Engineer - AI Coding Agent",
-   "empresa": "Mercor",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-27T02:07:09+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent?utm_source=api",
-   "descripcion": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-   "rubro": "Tecnología",
    "primer_empleo": false
   },
   {
@@ -239,18 +275,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api",
    "descripcion": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "DevOps Engineer",
-   "empresa": "Everything",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:43+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api",
-   "descripcion": "Everything is a technology startup based in Hong Kong, and we are hiring a DevOps Engineer (Hong Kong, hybrid or remote, full-time, worldwide candidates welcome).",
    "rubro": "Tecnología",
    "primer_empleo": false
   },
@@ -684,42 +708,6 @@
    "url": "https://himalayas.app/companies/yole-group/jobs/senior-technology-market-analyst-semiconductor-materials?utm_source=api",
    "descripcion": "This is a remote position.  Yole Group is an international company recognized for its expertise in analyzing markets, technological developments, and supply chains, as well as the strategy of key players in the semiconductor, photonic, and electronic sectors.",
    "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Site Contracts Lead",
-   "empresa": "Parexel",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T08:57:39+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/parexel/jobs/site-contracts-lead?utm_source=api",
-   "descripcion": "When our values align, there's no limit to what we can achieve.",
-   "rubro": "Salud",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Junior Product Manager | Remote (LATAM) 🏕️📋",
-   "empresa": "Atomic HR",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T08:03:26+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/atomic-hr/jobs/junior-product-manager-remote-latam?utm_source=api",
-   "descripcion": "Company Overview Our client is a software company that makes reservation and payment software for campgrounds and RV parks.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Remote Travel Advisor",
-   "empresa": "Sweetcarolinatravels",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-25T07:46:45+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/sweetcarolinatravels/jobs/remote-travel-advisor-4463289664?utm_source=api",
-   "descripcion": "As a Remote Travel Advirsor, you’ll play a mission-critical role in supporting our clients from their very first trip idea all the way to their safe return home.",
-   "rubro": "Atención al cliente",
    "primer_empleo": false
   },
   {
