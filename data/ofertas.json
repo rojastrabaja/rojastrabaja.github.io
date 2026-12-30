@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T16:51:57.263056+00:00",
+ "actualizado": "2026-12-30T02:19:22.033150+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -9,11 +9,131 @@
  },
  "resumen": {
   "encontradas": 66,
-  "vencidas_quitadas": 9,
+  "vencidas_quitadas": 10,
   "duplicadas_quitadas": 0,
-  "publicadas": 57
+  "publicadas": 56
  },
  "ofertas": [
+  {
+   "titulo": "#22 Forward Deployed Airflow Specialist",
+   "empresa": "Mutt Data",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T20:07:48+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mutt-data/jobs/22-forward-deployed-airflow-specialist?utm_source=api",
+   "descripcion": "🚀 Join Our Remote Data Products & Machine Learning Startup!",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Support Engineer - AMERS - FTC",
+   "empresa": "Kinsta",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T19:36:27+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/kinsta/jobs/support-engineer-amers-ftc?utm_source=api",
+   "descripcion": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Cloud Migration Engineer - PE",
+   "empresa": "Whitestack",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T18:19:12+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/whitestack/jobs/cloud-migration-engineer-pe-3556604344?utm_source=api",
+   "descripcion": "Resumen Buscamos a un Cloud Migration Engineer apasionado por acompañar a clientes de misión crítica en la evolución de sus cargas de trabajo hacia entornos Cloud Native.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Sales Representative",
+   "empresa": "Wintermeyer Ventures",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T17:40:54+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/sales-representative?utm_source=api",
+   "descripcion": "Clera is a recruiting firm.  We're hiring for this role on behalf of a client.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Desarrollador Full Stack Mobile + Azure SR",
+   "empresa": "Softtek",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T17:10:58+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/softtek/jobs/desarrollador-full-stack-mobile-azure-sr?utm_source=api",
+   "descripcion": "Desarrollador Mobile Full Stack Sr Descripción del puesto • Ingeniería en Sistemas o carrera afín (graduado/a o en curso).",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Founding Harness Engineer",
+   "empresa": "Wintermeyer Ventures",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T16:07:32+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/founding-harness-engineer?utm_source=api",
+   "descripcion": "Clera is a recruiting firm.  We're hiring for this role on behalf of a client.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior Talent Acquisition",
+   "empresa": "Blackfluo.ai",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T16:00:33+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/blackfluo-ai/jobs/senior-talent-acquisition?utm_source=api",
+   "descripcion": "Job Description: • Location: Fully remote, open to candidates based in Brazil, Colombia, Argentina, Uruguay, Chile or Peru • Start date: ASAP • Contract: Freelance • Languages: English is mandatory; Spanish or Portuguese is a plus About Konkret Konkret is on a mission to help early-stage startups an",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Site Activation Specialist with Clinical Research Experience, Home-Based in Buen",
+   "empresa": "Syneos Health India Private Limited",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T15:40:23+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/site-activation-specialist-with-clinical-research-experience-home-based-in-buen?utm_source=api",
+   "descripcion": "Site Activation Specialist with Clinical Research Experience, Home-Based in Buenos Aires/Argentina (Client Dedicated) Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success.",
+   "rubro": "Salud",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Freelance 3D Character Rigger & Animator",
+   "empresa": "bored panda",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T15:14:27+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/jobs-boredpanda/jobs/freelance-3d-character-rigger-animator?utm_source=api",
+   "descripcion": "We're Bored Panda Group – one of the world's leading tech-driven media and entertainment companies, creating uplifting content in 17 languages for people of all ages.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Performance Designer | Remote | LATAM Only | 81188",
+   "empresa": "Remote Talent LATAM",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-29T13:59:00+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/remote-talent-latam/jobs/performance-designer-remote-latam-only-81188?utm_source=api",
+   "descripcion": "About us: At Remote Talent LATAM, we connect top Latin American talent with leading U.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
   {
    "titulo": "Creative Strategist | Remote | LATAM Only | 81189",
    "empresa": "Remote Talent LATAM",
@@ -543,18 +663,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Record POV Videos with Your Phone",
-   "empresa": "Mindrift",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-27T02:54:34+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4600658603?utm_source=api",
-   "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": true
-  },
-  {
    "titulo": "Coordinador Operativo Logistico - Part time Remoto",
    "empresa": "Grupo Ceta",
    "localidad": "Remoto",
@@ -567,18 +675,6 @@
    "primer_empleo": false
   },
   {
-   "titulo": "Remote POV video recording, choose your own hours",
-   "empresa": "Mindrift",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T23:32:33+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-4162851904?utm_source=api",
-   "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": true
-  },
-  {
    "titulo": "Clasificador Aduanero Eventual GBA CABA",
    "empresa": "Grupo Ceta",
    "localidad": "Remoto",
@@ -589,114 +685,6 @@
    "descripcion": "En Ceta Capital Humano, nos encontramos en la búsqueda de un Empleado Eventual de Clasificación Aduanera, para incorporarse a importante empresa de logística y paquetería, para trabajar de forma remota Principales tareas: Clasificar las mercancías de acuerdo a la normativa vigente, para determinar l",
    "rubro": "Tecnología",
    "primer_empleo": true
-  },
-  {
-   "titulo": "Full-Time Leasing Operations Lead",
-   "empresa": "Elevate Rentals",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:46+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/elevate-rentals/jobs/full-time-leasing-operations-lead?utm_source=api",
-   "descripcion": "Elevate Rentals is hiring a full-time, remote Leasing Operations Lead for candidates based in Latin America (including the Dominican Republic, Chile and Colombia) or the Philippines.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Chief Operating Officer (COO)",
-   "empresa": "Birdfeed AI",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:45+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-operating-officer-coo?utm_source=api",
-   "descripcion": "About Birdfeed Birdfeed is a Shopify app that shows store owners whether ChatGPT names their shop when shoppers ask it what to buy.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Chief Technology Officer (CTO)",
-   "empresa": "Birdfeed AI",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:45+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-technology-officer-cto?utm_source=api",
-   "descripcion": "About Birdfeed Birdfeed is a Shopify app that shows store owners whether ChatGPT names their shop when shoppers ask it what to buy.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "AI Safety Evaluator – Italian",
-   "empresa": "Deccan AI",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:45+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian?utm_source=api",
-   "descripcion": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Italian speakers currently residing in Budapest, Hungary.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Digital Sales & Business Executive (US Market)",
-   "empresa": "RepairCoreX",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:45+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/repaircorex/jobs/digital-sales-business-executive-us-market?utm_source=api",
-   "descripcion": "Worldwide applicants welcome.  You can apply from anywhere in the world.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "AI Safety Evaluator – French",
-   "empresa": "Deccan AI",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:44+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-french?utm_source=api",
-   "descripcion": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native French speakers currently residing in Budapest, Hungary.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "AI Safety Evaluator – German (Budapest, Hungary)",
-   "empresa": "Deccan AI",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:40:44+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-german-budapest-hungary?utm_source=api",
-   "descripcion": "Required Location: Budapest, Hungary Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native German speakers currently residing in Budapest, Hungary.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Analista de RRHH Jr (guardia)",
-   "empresa": "Grupo Ceta",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-26T20:19:12+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/grupo-ceta/jobs/analista-de-rrhh-jr-guardia?utm_source=api",
-   "descripcion": "🔍En Grupo Ceta estamos en búsqueda de un Analista de RRHH Jr para unirse a nuestro equipo!",
-   "rubro": "Administración",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Senior React Full-stack Developer",
-   "empresa": "lemon.io",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-22T18:38:50+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer-2233967012?utm_source=api",
-   "descripcion": "helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
   }
  ]
 }
