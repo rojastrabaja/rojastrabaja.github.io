@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T02:00:24.388982+00:00",
+ "actualizado": "2026-12-31T16:52:08.240321+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -9,11 +9,131 @@
  },
  "resumen": {
   "encontradas": 66,
-  "vencidas_quitadas": 9,
+  "vencidas_quitadas": 10,
   "duplicadas_quitadas": 1,
-  "publicadas": 56
+  "publicadas": 55
  },
  "ofertas": [
+  {
+   "titulo": "Customer Support Specialist - LATAM",
+   "empresa": "Mize",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T13:01:40+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mize/jobs/customer-support-specialist-latam-6473385557?utm_source=api",
+   "descripcion": "Description Mize is a dynamic Fintech-travel startup headquartered in Tel Aviv, with a global presence in Argentina, Spain, the UK, the US, and India.",
+   "rubro": "Atención al cliente",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "SAP Cloud ERP – Project Leader",
+   "empresa": "SEIDOR",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T11:54:25+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/seidor/jobs/sap-cloud-erp-project-leader?utm_source=api",
+   "descripcion": "SEIDOR North America is looking for SAP Cloud ERP Consultants to join our award-winning team!",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Senior DevOps Engineer",
+   "empresa": "Planner 5D",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T11:11:59+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/planner-5d/jobs/senior-devops-engineer-6485319752?utm_source=api",
+   "descripcion": "About us: Planner 5D is a global hub for home design, uniting over 100+ million users in 230 territories around our planet (yes, we have 2 users connecting from Antarctica each month!",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Healthcare Sales & Appointment Setter - Chiropractic Practice",
+   "empresa": "Winning Assistants",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T09:56:49+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/winning-assistants/jobs/healthcare-sales-appointment-setter-chiropractic-practice?utm_source=api",
+   "descripcion": "Job Title: Healthcare Sales & Appointment Setter - Chiropractic Practice Position Type: Part-Time (20 hours per week) Work Hours: 4 hours per day, Mountain Time (exact shift to be confirmed) Work Days: Monday to Friday Salary: $6–$7 per hour, depending on experience Job Code: TW-ILH Workplace: Remot",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Record POV videos at home, flexible schedule",
+   "empresa": "Mindrift",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T09:00:23+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-6684432460?utm_source=api",
+   "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Workforce Management Manager (LATAM)",
+   "empresa": "Ovation Law Firm",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T08:25:32+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/ovation-law-firm/jobs/workforce-management-manager-latam?utm_source=api",
+   "descripcion": "About Us Ovation Law Firm is a fast-growing, consumer-focused law firm representing clients in Lemon Law and Personal Injury matters.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "AI-First Statistician, Predictive Analytics (Contract)",
+   "empresa": "MarketFully",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T07:35:50+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/marketfully/jobs/ai-first-statistician-predictive-analytics-contract-6124365036?utm_source=api",
+   "descripcion": "Where: Fully remote When: EST hours plus overlap with Poland hours as needed.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Amazon Graphic Designer/Sr. Graphic Designer",
+   "empresa": "Lux Decor Collection",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T07:28:31+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/lux-decor-collection/jobs/amazon-graphic-designer-sr-graphic-designer?utm_source=api",
+   "descripcion": "Conceptualize and produce high-quality amazon graphic designs including infographics, product listing images of amazon, main images, A+ content of Amazon, storefronts, insert cards, and packaging for Amazon.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Record First-Person Videos of Everyday Tasks",
+   "empresa": "Mindrift",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T06:13:25+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/mindrift/jobs/record-first-person-videos-of-everyday-tasks-7109700365?utm_source=api",
+   "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": true
+  },
+  {
+   "titulo": "Voice Director - Spanish (Argentina)",
+   "empresa": "TransPerfect",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2026-12-31T01:54:59+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/transperfect/jobs/voice-director-spanish-argentina?utm_source=api",
+   "descripcion": "• Work Location: Remote in Argentina • Engagement Model: Independent Contractor/Freelance • Estimated Workload: 15 hours • Estimated Project Duration: 2 weeks, with the possibility of extension • Estimated Start Date: To be confirmed, likely after the holidays • Language Needed: Spanish (Argentina),",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
   {
    "titulo": "Senior PPC Manager | Remote | LATAM Only | 82021",
    "empresa": "Remote Talent LATAM",
@@ -109,18 +229,6 @@
    "descripcion": "The first call decides how a new student feels about the months ahead.",
    "rubro": "Tecnología",
    "primer_empleo": true
-  },
-  {
-   "titulo": "Full-Stack Software Engineer (TypeScript, React & Automation)",
-   "empresa": "Luudo LLC",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T23:06:37+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation?utm_source=api",
-   "descripcion": "Remote • 20 hours per week • USD $15–$20 per hour • One-month paid trial Luudo builds software and manages websites for small businesses.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
   },
   {
    "titulo": "High-Ticket Appointment Setter | Inbound, Remote | EUR 3,300-5,000/month OTE",
@@ -565,126 +673,6 @@
    "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
    "rubro": "Tecnología",
    "primer_empleo": true
-  },
-  {
-   "titulo": "Client Implementation & Operations Analyst",
-   "empresa": "Hire Hangar",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T01:48:00+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/client-implementation-operations-analyst?utm_source=api",
-   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Bioinformatics Expert - AI Research Project",
-   "empresa": "G2i Inc.",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T01:42:40+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/bioinformatics-expert-ai-research-project?utm_source=api",
-   "descripcion": "About G2i We are an AI engineering company based in Miami.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Revenue & Operations Manager",
-   "empresa": "Hire Hangar",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T01:16:04+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/revenue-operations-manager?utm_source=api",
-   "descripcion": "Join Hire Hangar and work with fast-growing global companies while building a long-term career.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Quantum Computing Expert - AI Research Project",
-   "empresa": "G2i Inc.",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T01:09:09+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/quantum-computing-expert-ai-research-project?utm_source=api",
-   "descripcion": "About G2i We are an AI engineering company based in Miami.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Physics Expert - AI Research Project",
-   "empresa": "G2i Inc.",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T01:05:03+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/physics-expert-ai-research-project?utm_source=api",
-   "descripcion": "About G2i We are an AI engineering company based in Miami.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior Backend Engineer – Customer Focus Group (CFG)",
-   "empresa": "CommIT",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T00:18:49+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/commit/jobs/senior-backend-engineer-customer-focus-group-cfg?utm_source=api",
-   "descripcion": "Description We are hiring a Senior Backend Engineer for its Customer Focus Group (CFG) — a technical team that bridges engineering and the commercial side of the product.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "V101C - Executive Assistant to the Attorney",
-   "empresa": "Job Duck",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-29T23:30:22+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/job-duck/jobs/v101c-executive-assistant-to-the-attorney?utm_source=api",
-   "descripcion": "For ambitious, culturally diverse, curious minds seeking booming careers, Job Duck unlocks and nurtures your potential.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Security & Compliance Specialist (GRC + IT)",
-   "empresa": "doola",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-29T23:28:53+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/doola/jobs/security-compliance-specialist-grc-it?utm_source=api",
-   "descripcion": "About doola doola is a dynamic company committed to simplifying the complexities of business formation, payment setup, compliance, taxes, and more.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "#22 Forward Deployed Airflow Specialist",
-   "empresa": "Mutt Data",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-29T20:07:48+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mutt-data/jobs/22-forward-deployed-airflow-specialist?utm_source=api",
-   "descripcion": "🚀 Join Our Remote Data Products & Machine Learning Startup!",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Support Engineer - AMERS - FTC",
-   "empresa": "Kinsta",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-29T19:36:27+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/kinsta/jobs/support-engineer-amers-ftc?utm_source=api",
-   "descripcion": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
   }
  ]
 }
