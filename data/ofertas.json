@@ -1,19 +1,43 @@
 {
- "actualizado": "2027-01-01T16:58:57.155996+00:00",
+ "actualizado": "2027-01-02T02:19:10.570298+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
   "Jooble": 0,
   "Himalayas": 60,
-  "Get on Board": 6
+  "Get on Board": 5
  },
  "resumen": {
-  "encontradas": 66,
-  "vencidas_quitadas": 11,
+  "encontradas": 65,
+  "vencidas_quitadas": 10,
   "duplicadas_quitadas": 0,
   "publicadas": 55
  },
  "ofertas": [
+  {
+   "titulo": "Sales Account Specialist",
+   "empresa": "Alia Services",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-01T16:32:24+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/alia/jobs/sales-account-specialist?utm_source=api",
+   "descripcion": "Location: 100% Remote – Latin America Employment Type: Full-time Salary: $1,200 USD per month Important: This position is exclusively open to candidates residing in Latin America.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Executive Virtual Assistant (Remote | LATAM Only)",
+   "empresa": "Purple",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-01T15:15:48+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/gowithpurple/jobs/executive-virtual-assistant-remote-latam-only?utm_source=api",
+   "descripcion": "Summary: We're hiring an Executive Virtual Assistant to support leadership with daily operations, communication, scheduling, reporting, and organizational management.",
+   "rubro": "Administración",
+   "primer_empleo": false
+  },
   {
    "titulo": "Accounts Payable Team Lead",
    "empresa": "Alia Services",
@@ -647,30 +671,6 @@
    "fuente": "Himalayas",
    "url": "https://himalayas.app/companies/gofasti/jobs/1221-fullstack-developer-net-angular?utm_source=api",
    "descripcion": "We Make Remote Work Remarkable • TopTalent from LatAm Hello!",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Forward Deployed Marketing Engineer",
-   "empresa": "Improvado",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T22:06:53+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/improvado/jobs/forward-deployed-marketing-engineer-5898725215?utm_source=api",
-   "descripcion": "Improvado is an AI-powered marketing data platform built for mid-market and enterprise teams.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "JR-244140 .Net developer Senior",
-   "empresa": "Customertimes",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T21:45:04+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/customertimes/jobs/jr-244140-net-developer-senior?utm_source=api",
-   "descripcion": "Hello, our name is Customertimes, but you can call us CT.",
    "rubro": "Tecnología",
    "primer_empleo": false
   }
