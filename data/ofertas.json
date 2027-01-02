@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T02:19:10.570298+00:00",
+ "actualizado": "2027-01-02T15:55:01.454600+00:00",
  "dias": 7,
  "fuentes": {
   "Formulario propio": 0,
@@ -14,6 +14,78 @@
   "publicadas": 55
  },
  "ofertas": [
+  {
+   "titulo": "Head of Paid Media – 100% Remote",
+   "empresa": "O'Connell Digital Media Group",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-02T05:57:00+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/o-connell-digital-media-group/jobs/head-of-paid-media-100-remote?utm_source=api",
+   "descripcion": "We’re hunting for a driven, strategic-minded Head of Paid Media to lead the optimization of our media buying team.",
+   "rubro": "Diseño y marketing",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "QA Analyst, Origination",
+   "empresa": "Greenbox Capital",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-02T05:25:48+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/greenbox-capital/jobs/qa-analyst-origination?utm_source=api",
+   "descripcion": "Location: Remote, South America Why This Role Matters At Greenbox Capital, technology is central to how we deliver financing solutions to small businesses.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Product Manager – Core Banking Global",
+   "empresa": "Bold +",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-02T05:22:06+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/bold-plus/jobs/product-manager-core-banking-global?utm_source=api",
+   "descripcion": "Bold Nuestra compañía fue fundada en Mayo de 2019 por un equipo de personas increíbles y con una experiencia única, el grupo de fundadores está conformado por los creadores de PayU Latam y otras empresas expertas en tecnología financiera.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Medical Monitor, Rheumatology, Canada or Argentina",
+   "empresa": "Indero",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-01T23:47:54+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/indero/jobs/medical-monitor-rheumatology-canada-or-argentina?utm_source=api",
+   "descripcion": "Description Medical Monitor Rheumatology, Canada or Argentina The Medical Monitor Rheumatology provides medical and scientific support to clinical research programs.",
+   "rubro": "Salud",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "LATAM Senior Member of Technical Staff",
+   "empresa": "Wintermeyer Ventures",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-01T21:29:18+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/latam-senior-member-of-technical-staff?utm_source=api",
+   "descripcion": "Clera is a recruiting firm.  We're recruiting for this role through a partner.",
+   "rubro": "Tecnología",
+   "primer_empleo": false
+  },
+  {
+   "titulo": "Consultor Senior de Ventas Educativas",
+   "empresa": "TripleTen",
+   "localidad": "Remoto",
+   "modalidad": "Remoto",
+   "fecha": "2027-01-01T18:14:37+00:00",
+   "fuente": "Himalayas",
+   "url": "https://himalayas.app/companies/tripleten/jobs/consultor-senior-de-ventas-educativas-4142820401?utm_source=api",
+   "descripcion": "Description 📚TripleTen es la Edtech #1 en Estados Unidos.",
+   "rubro": "Comercio y ventas",
+   "primer_empleo": false
+  },
   {
    "titulo": "Sales Account Specialist",
    "empresa": "Alia Services",
@@ -601,78 +673,6 @@
    "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
    "rubro": "Diseño y marketing",
    "primer_empleo": true
-  },
-  {
-   "titulo": "Customer Success Coordinator",
-   "empresa": "Smartaira",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T23:33:32+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/smartaira/jobs/customer-success-coordinator?utm_source=api",
-   "descripcion": "Company Overview: Smartaira is a leading national independent internet service provider specializing in smarter internet and entertainment solutions for property owners and managers.",
-   "rubro": "Atención al cliente",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Senior QA Engineer, Automation - Remote - LATAM",
-   "empresa": "Avantpage",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T23:15:55+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/avantpage/jobs/senior-qa-engineer-automation-remote-latam?utm_source=api",
-   "descripcion": "About Avantpage At Avantpage, we help people access the information they need, in the language they understand.",
-   "rubro": "Tecnología",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "Remote POV video recording, choose your own hours",
-   "empresa": "Mindrift",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T23:09:12+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/mindrift/jobs/remote-pov-video-recording-choose-your-own-hours-8988719390?utm_source=api",
-   "descripcion": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
-   "rubro": "Diseño y marketing",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "Student Onboarding Specialist",
-   "empresa": "Zero To Hero Trading",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T23:06:37+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/zero-to-hero-trading/jobs/student-onboarding-specialist?utm_source=api",
-   "descripcion": "The first call decides how a new student feels about the months ahead.",
-   "rubro": "Tecnología",
-   "primer_empleo": true
-  },
-  {
-   "titulo": "High-Ticket Appointment Setter | Inbound, Remote | EUR 3,300-5,000/month OTE",
-   "empresa": "Media Removal",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T23:06:36+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/media-removal/jobs/high-ticket-appointment-setter-inbound-remote-eur-3-300-5-000-month-ote?utm_source=api",
-   "descripcion": "We're Media Removal.  We remove harmful and false content online for companies and public figures.",
-   "rubro": "Comercio y ventas",
-   "primer_empleo": false
-  },
-  {
-   "titulo": "1221 - Fullstack Developer (.Net & Angular)",
-   "empresa": "GoFasti",
-   "localidad": "Remoto",
-   "modalidad": "Remoto",
-   "fecha": "2026-12-30T22:42:56+00:00",
-   "fuente": "Himalayas",
-   "url": "https://himalayas.app/companies/gofasti/jobs/1221-fullstack-developer-net-angular?utm_source=api",
-   "descripcion": "We Make Remote Work Remarkable • TopTalent from LatAm Hello!",
-   "rubro": "Tecnología",
-   "primer_empleo": false
   }
  ]
 }
